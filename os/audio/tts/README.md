@@ -34,6 +34,18 @@ node os/cli.mjs make os/examples/read-phone.story.json --voice command --out out
 
 `tts_bench.py` 可以复现这张表（先 `WITH_ASR=1 ./fetch_models.sh`）。
 
+## GPU：CosyVoice 3 / Qwen3-TTS（2026-12-11，RTX 6000 Ada）
+
+`gpu_tts.py` 用同样的 `--voice --emotion --text --out` 参数包了两个 GPU 引擎（`cosy_f`、`qwen_f`、`qwen_f2`、`qwen_m`、`qwen_m2`），可以直接接到 `DIRECTOR_TTS_CMD`；`--batch` 批量合成并记时。`gpu_bench.py` 用同一套 12 句和 Paraformer 打分（`bench_set.py` 是两边共用的测试集）。环境与作业脚本见 `os/gpu/`。
+
+| 声音 | 字错率（原文 → 前处理后） | RTF | 峰值显存 |
+|---|---|---|---|
+| Qwen3-TTS 1.7B CustomVoice · Uncle_Fu（男） | 1.4% → **1.4%** | 1.13 | 4.2 GB |
+| Qwen3-TTS 1.7B CustomVoice · Serena（女） | 3.2% → **1.9%** | 1.15 | 4.2 GB |
+| Fun-CosyVoice3 0.5B · 仓库自带提示音（女，零样本） | 4.2% → 3.4% | **0.42** | 3.4 GB |
+
+单卡、非流式、没开 vLLM / FlashAttention。Qwen 最准但比实时慢；CosyVoice 快 2.7 倍，适合克隆固定声音。逐句结果在 `results/`。
+
 ## 和 CosyVoice 3 / Qwen3-TTS 的关系
 
 这三个是"云端 CPU 能跑"的保底方案。CosyVoice 3 和 Qwen3-TTS 有情感指令和更自然的韵律，但需要 GPU 和 huggingface.co 下载权重，云端容器两样都没有。有 GPU 主机时，写一个同样参数（`--voice --emotion --text --out`）的脚本，把 `DIRECTOR_TTS_CMD` 指过去即可，流水线不用改。
