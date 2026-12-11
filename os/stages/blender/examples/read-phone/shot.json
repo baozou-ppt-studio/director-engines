@@ -1,0 +1,1016 @@
+{
+  "version": "shot/1",
+  "id": "read-2-phone",
+  "title": "手机替我回",
+  "fps": 30,
+  "format": {
+    "aspect": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "lang": "zh"
+  },
+  "setting": {
+    "id": "bedroom"
+  },
+  "cast": [
+    {
+      "id": "p",
+      "name": "手机",
+      "archetype": "robot",
+      "look": {
+        "color": "#ffb02e"
+      },
+      "voice": "female",
+      "mark": {
+        "x": -0.65,
+        "y": 0
+      },
+      "facing": 1
+    },
+    {
+      "id": "b",
+      "name": "我",
+      "archetype": "straight",
+      "look": {
+        "color": "#4f8cff"
+      },
+      "voice": "male",
+      "mark": {
+        "x": 0.65,
+        "y": 0
+      },
+      "facing": -1
+    }
+  ],
+  "shots": [
+    {
+      "shotId": "s01_hook",
+      "beatId": "b1",
+      "role": "hook",
+      "tension": 6,
+      "startSec": 0,
+      "durationSec": 2.426,
+      "camera": {
+        "preset": "closeup",
+        "target": "p",
+        "movement": "push_in"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "annoyed",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "neutral",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b1",
+          "glyph": "📱",
+          "near": "p"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 2.196
+        }
+      ]
+    },
+    {
+      "shotId": "s02_hook",
+      "beatId": "b1",
+      "role": "hook",
+      "tension": 6,
+      "startSec": 2.426,
+      "durationSec": 2.169,
+      "camera": {
+        "preset": "medium",
+        "target": "b",
+        "movement": "static"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "annoyed",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "deadpan",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b1",
+          "glyph": "📱",
+          "near": "b"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "b",
+          "atSec": 0.08,
+          "durationSec": 1.939
+        }
+      ]
+    },
+    {
+      "shotId": "s03_escalate",
+      "beatId": "b2",
+      "role": "escalate",
+      "tension": 6,
+      "startSec": 4.595,
+      "durationSec": 2.098,
+      "camera": {
+        "preset": "over_shoulder",
+        "target": "p",
+        "movement": "static",
+        "overShoulderOf": "b"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "deadpan",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b2",
+          "glyph": "💬",
+          "near": "p"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 1.868
+        }
+      ]
+    },
+    {
+      "shotId": "s04_escalate",
+      "beatId": "b2",
+      "role": "escalate",
+      "tension": 6,
+      "startSec": 6.693,
+      "durationSec": 1.409,
+      "camera": {
+        "preset": "medium",
+        "target": "b",
+        "movement": "static",
+        "overShoulderOf": "p"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b2",
+          "glyph": "💬",
+          "near": "b"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "b",
+          "atSec": 0.08,
+          "durationSec": 1.179
+        }
+      ]
+    },
+    {
+      "shotId": "s05_escalate",
+      "beatId": "b2",
+      "role": "escalate",
+      "tension": 6,
+      "startSec": 8.102,
+      "durationSec": 0.9,
+      "camera": {
+        "preset": "closeup",
+        "target": "b",
+        "movement": "punch_in",
+        "shake": 0
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b2",
+          "glyph": "💬",
+          "near": "b"
+        }
+      ],
+      "speaking": []
+    },
+    {
+      "shotId": "s06_escalate",
+      "beatId": "b3",
+      "role": "escalate",
+      "tension": 7,
+      "startSec": 9.002,
+      "durationSec": 1.548,
+      "camera": {
+        "preset": "over_shoulder",
+        "target": "p",
+        "movement": "push_in",
+        "overShoulderOf": "b"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "neutral",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b3",
+          "glyph": "🧊",
+          "near": "p"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 1.318
+        }
+      ]
+    },
+    {
+      "shotId": "s07_escalate",
+      "beatId": "b3",
+      "role": "escalate",
+      "tension": 7,
+      "startSec": 10.55,
+      "durationSec": 2.055,
+      "camera": {
+        "preset": "medium",
+        "target": "b",
+        "movement": "static",
+        "overShoulderOf": "p"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "neutral",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "scared",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b3",
+          "glyph": "🧊",
+          "near": "b"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "b",
+          "atSec": 0.08,
+          "durationSec": 1.825
+        }
+      ]
+    },
+    {
+      "shotId": "s08_escalate",
+      "beatId": "b4",
+      "role": "escalate",
+      "tension": 8,
+      "startSec": 12.605,
+      "durationSec": 1.969,
+      "camera": {
+        "preset": "closeup",
+        "target": "p",
+        "movement": "push_in"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "scared",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b4",
+          "glyph": "🔥",
+          "near": "p"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 1.739
+        }
+      ]
+    },
+    {
+      "shotId": "s09_escalate",
+      "beatId": "b4",
+      "role": "escalate",
+      "tension": 8,
+      "startSec": 14.574,
+      "durationSec": 1.667,
+      "camera": {
+        "preset": "closeup",
+        "target": "b",
+        "movement": "static"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "angry",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b4",
+          "glyph": "🔥",
+          "near": "b"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "b",
+          "atSec": 0.08,
+          "durationSec": 1.437
+        }
+      ]
+    },
+    {
+      "shotId": "s10_escalate",
+      "beatId": "b4",
+      "role": "escalate",
+      "tension": 8,
+      "startSec": 16.241,
+      "durationSec": 0.9,
+      "camera": {
+        "preset": "closeup",
+        "target": "p",
+        "movement": "punch_in",
+        "shake": 0.6
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "angry",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b4",
+          "glyph": "🔥",
+          "near": "p"
+        }
+      ],
+      "speaking": []
+    },
+    {
+      "shotId": "s11_turn",
+      "beatId": "b5",
+      "role": "turn",
+      "tension": 8,
+      "startSec": 17.141,
+      "durationSec": 2.371,
+      "camera": {
+        "preset": "medium",
+        "target": "p",
+        "movement": "static"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "angry",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b5",
+          "glyph": "🤖",
+          "near": "p"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 2.141
+        }
+      ]
+    },
+    {
+      "shotId": "s12_turn",
+      "beatId": "b5",
+      "role": "turn",
+      "tension": 8,
+      "startSec": 19.512,
+      "durationSec": 0.55,
+      "camera": {
+        "preset": "two_shot",
+        "target": "two",
+        "movement": "static"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "angry",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b5",
+          "glyph": "🤖",
+          "near": "p"
+        }
+      ],
+      "speaking": []
+    },
+    {
+      "shotId": "s13_turn",
+      "beatId": "b5",
+      "role": "turn",
+      "tension": 8,
+      "startSec": 20.062,
+      "durationSec": 2.549,
+      "camera": {
+        "preset": "closeup",
+        "target": "b",
+        "movement": "crash_zoom"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "confused",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b5",
+          "glyph": "🤖",
+          "near": "b"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "b",
+          "atSec": 0.08,
+          "durationSec": 2.319
+        }
+      ]
+    },
+    {
+      "shotId": "s14_turn",
+      "beatId": "b5",
+      "role": "turn",
+      "tension": 8,
+      "startSec": 22.611,
+      "durationSec": 0.7,
+      "camera": {
+        "preset": "closeup",
+        "target": "b",
+        "movement": "static"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b5",
+          "glyph": "🤖",
+          "near": "b"
+        }
+      ],
+      "speaking": []
+    },
+    {
+      "shotId": "s15_payoff",
+      "beatId": "b6",
+      "role": "payoff",
+      "tension": 9,
+      "startSec": 23.311,
+      "durationSec": 1.838,
+      "camera": {
+        "preset": "closeup",
+        "target": "p",
+        "movement": "crash_zoom",
+        "shake": 0.8
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b6",
+          "glyph": "💍",
+          "near": "p"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 1.608
+        }
+      ]
+    },
+    {
+      "shotId": "s16_payoff",
+      "beatId": "b6",
+      "role": "payoff",
+      "tension": 9,
+      "startSec": 25.149,
+      "durationSec": 2.085,
+      "camera": {
+        "preset": "closeup",
+        "target": "b",
+        "movement": "crash_zoom",
+        "shake": 0.8
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "happy",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_b6",
+          "glyph": "💍",
+          "near": "b"
+        }
+      ],
+      "speaking": [
+        {
+          "by": "b",
+          "atSec": 0.08,
+          "durationSec": 1.855
+        }
+      ]
+    },
+    {
+      "shotId": "s17_button",
+      "beatId": "b7",
+      "role": "button",
+      "tension": 5,
+      "startSec": 27.234,
+      "durationSec": 2.193,
+      "camera": {
+        "preset": "wide",
+        "target": "two",
+        "movement": "pull_out"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [],
+      "speaking": [
+        {
+          "by": "p",
+          "atSec": 0.08,
+          "durationSec": 1.963
+        }
+      ]
+    },
+    {
+      "shotId": "s18_button",
+      "beatId": "b7",
+      "role": "button",
+      "tension": 5,
+      "startSec": 29.427,
+      "durationSec": 0.8,
+      "camera": {
+        "preset": "wide",
+        "target": "two",
+        "movement": "static"
+      },
+      "actors": [
+        {
+          "id": "p",
+          "action": "idle",
+          "emotion": "smug",
+          "lookAt": "b"
+        },
+        {
+          "id": "b",
+          "action": "idle",
+          "emotion": "shock",
+          "lookAt": "p"
+        }
+      ],
+      "props": [],
+      "speaking": []
+    }
+  ],
+  "durationSec": 30.227,
+  "soundtrack": {
+    "dialogue": [
+      {
+        "lineId": "l01",
+        "key": "b1:0",
+        "by": "p",
+        "text": "九条消息，你一条没回。",
+        "emotion": "annoyed",
+        "startSec": 0.08,
+        "durationSec": 2.196
+      },
+      {
+        "lineId": "l02",
+        "key": "b1:1",
+        "by": "b",
+        "text": "我在等灵感。",
+        "emotion": "deadpan",
+        "startSec": 2.506,
+        "durationSec": 1.939
+      },
+      {
+        "lineId": "l03",
+        "key": "b2:0",
+        "by": "p",
+        "text": "那我替你回了个嗯。",
+        "emotion": "smug",
+        "startSec": 4.675,
+        "durationSec": 1.868
+      },
+      {
+        "lineId": "l04",
+        "key": "b2:1",
+        "by": "b",
+        "text": "嗯？你疯了？",
+        "emotion": "shock",
+        "startSec": 6.773,
+        "durationSec": 1.179
+      },
+      {
+        "lineId": "l05",
+        "key": "b3:0",
+        "by": "p",
+        "text": "她回了个哦。",
+        "emotion": "neutral",
+        "startSec": 9.082,
+        "durationSec": 1.318
+      },
+      {
+        "lineId": "l06",
+        "key": "b3:1",
+        "by": "b",
+        "text": "完了，哦比嗯还冷。",
+        "emotion": "scared",
+        "startSec": 10.63,
+        "durationSec": 1.825
+      },
+      {
+        "lineId": "l07",
+        "key": "b4:0",
+        "by": "p",
+        "text": "我又回了个好的。",
+        "emotion": "smug",
+        "startSec": 12.685,
+        "durationSec": 1.739
+      },
+      {
+        "lineId": "l08",
+        "key": "b4:1",
+        "by": "b",
+        "text": "你在吵架吗！",
+        "emotion": "angry",
+        "startSec": 14.654,
+        "durationSec": 1.437
+      },
+      {
+        "lineId": "l09",
+        "key": "b5:0",
+        "by": "p",
+        "text": "放心，对面也是她手机。",
+        "emotion": "happy",
+        "startSec": 17.221,
+        "durationSec": 2.141
+      },
+      {
+        "lineId": "l10",
+        "key": "b5:1",
+        "by": "b",
+        "text": "……你们聊多久了？",
+        "emotion": "confused",
+        "startSec": 20.142,
+        "durationSec": 2.319
+      },
+      {
+        "lineId": "l11",
+        "key": "b6:0",
+        "by": "p",
+        "text": "我们下周见家长。",
+        "emotion": "happy",
+        "startSec": 23.391,
+        "durationSec": 1.608
+      },
+      {
+        "lineId": "l12",
+        "key": "b6:1",
+        "by": "b",
+        "text": "我还没回她九条！",
+        "emotion": "shock",
+        "startSec": 25.229,
+        "durationSec": 1.855
+      },
+      {
+        "lineId": "l13",
+        "key": "b7:0",
+        "by": "p",
+        "text": "不用回了，已读就行。",
+        "emotion": "smug",
+        "startSec": 27.314,
+        "durationSec": 1.963
+      }
+    ],
+    "sfx": [
+      {
+        "name": "ding",
+        "atSec": 0
+      },
+      {
+        "name": "pop",
+        "atSec": 8.002
+      },
+      {
+        "name": "pop",
+        "atSec": 12.505
+      },
+      {
+        "name": "impact",
+        "atSec": 16.141
+      },
+      {
+        "name": "scratch",
+        "atSec": 19.512
+      },
+      {
+        "name": "impact",
+        "atSec": 25.049
+      },
+      {
+        "name": "impact",
+        "atSec": 27.134
+      },
+      {
+        "name": "ding",
+        "atSec": 27.234
+      }
+    ],
+    "music": {
+      "mood": "bouncy-comic",
+      "bpm": 112,
+      "startSec": 0,
+      "endSec": 30.227,
+      "dropouts": [
+        {
+          "startSec": 19.512,
+          "endSec": 20.062
+        }
+      ]
+    }
+  },
+  "captions": [
+    {
+      "startSec": 0.08,
+      "endSec": 2.276,
+      "by": "p",
+      "text": "九条消息，你一条没回。",
+      "role": "hook"
+    },
+    {
+      "startSec": 2.506,
+      "endSec": 4.445,
+      "by": "b",
+      "text": "我在等灵感。",
+      "role": "hook"
+    },
+    {
+      "startSec": 4.675,
+      "endSec": 6.543,
+      "by": "p",
+      "text": "那我替你回了个嗯。",
+      "role": "escalate"
+    },
+    {
+      "startSec": 6.773,
+      "endSec": 7.952,
+      "by": "b",
+      "text": "嗯？你疯了？",
+      "role": "escalate"
+    },
+    {
+      "startSec": 9.082,
+      "endSec": 10.4,
+      "by": "p",
+      "text": "她回了个哦。",
+      "role": "escalate"
+    },
+    {
+      "startSec": 10.63,
+      "endSec": 12.455,
+      "by": "b",
+      "text": "完了，哦比嗯还冷。",
+      "role": "escalate"
+    },
+    {
+      "startSec": 12.685,
+      "endSec": 14.424,
+      "by": "p",
+      "text": "我又回了个好的。",
+      "role": "escalate"
+    },
+    {
+      "startSec": 14.654,
+      "endSec": 16.091,
+      "by": "b",
+      "text": "你在吵架吗！",
+      "role": "escalate"
+    },
+    {
+      "startSec": 17.221,
+      "endSec": 19.362,
+      "by": "p",
+      "text": "放心，对面也是她手机。",
+      "role": "turn"
+    },
+    {
+      "startSec": 20.142,
+      "endSec": 22.461,
+      "by": "b",
+      "text": "……你们聊多久了？",
+      "role": "turn"
+    },
+    {
+      "startSec": 23.391,
+      "endSec": 24.999,
+      "by": "p",
+      "text": "我们下周见家长。",
+      "role": "payoff"
+    },
+    {
+      "startSec": 25.229,
+      "endSec": 27.084,
+      "by": "b",
+      "text": "我还没回她九条！",
+      "role": "payoff"
+    },
+    {
+      "startSec": 27.314,
+      "endSec": 29.277,
+      "by": "p",
+      "text": "不用回了，已读就行。",
+      "role": "button"
+    }
+  ],
+  "source": {
+    "storyId": "read-2-phone",
+    "structure": null
+  }
+}

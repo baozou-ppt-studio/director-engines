@@ -63,7 +63,7 @@ node os/cli.mjs feedback learn
 |---|---|---|---|
 | Canvas | ✅ 可出片 | 云端 / 本地 | 可以（程序绘制 + Noto Emoji, OFL） |
 | GMod | ✅ 导出 Scene IR，录制走现有 addon | Windows + GMod 主机 | 自用可以；对外要另拿许可 |
-| Blender（无头 Cycles） | 下一步：Shot IR → bpy 脚本，复用 `baozou-ppt-studio/creative` 的 Blender 导出 | 云端 CPU | 可以 |
+| Blender（bpy 无头） | ✅ `--stage blender`，见 `stages/blender/README.md`；整片要 GPU | 云端 GPU / 本地 | 可以（全程序建模） |
 | UE 5.6（Cutscene Agent MCP） | 规划：片场接口按它的 加角色 / 加动画 / 加相机 / 套机位模板 / 截图回看 操作对齐 | GPU 主机 | 看素材 |
 | VRChat | 维持现有 OSC 适配器 | 桌面客户端 | 平台条款限制自动化 |
 
