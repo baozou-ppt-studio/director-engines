@@ -253,12 +253,13 @@ def camera_at(t):
 
 spec = [int(x) for x in args.frames.split(":")] if args.frames else [0, N]
 a, b_, step = (spec + [1])[:3]
-t1 = time.time()
-n_done = 0
-for f in range(a, min(b_, N), step):
+b_ = min(b_, N)
+
+
+def apply(scene, *_):
+    f = scene.frame_current
     t = f / FPS
-    pts = FR[f]
-    for o, (x, z) in zip(balls, pts):
+    for o, (x, z) in zip(balls, FR[f]):
         o.location = (float(x), 0.0, float(z))
     left = int(np.sum(T_REL > t))
     for k, o in enumerate(waiting):
@@ -266,9 +267,16 @@ for f in range(a, min(b_, N), step):
     camera_at(t)
     cu.bevel_factor_end = smooth((t - REVEAL[0]) / (REVEAL[1] - REVEAL[0]))
     bell.hide_render = t < REVEAL[0]
-    sc.render.filepath = os.path.join(args.out, f"{f:05d}.jpg")
-    bpy.ops.render.render(write_still=True)
-    n_done += 1
-    if n_done % 30 == 1:
-        print(f"[galton] frame {f} {(time.time() - t1) / n_done:.2f}s/frame", flush=True)
+
+
+# One animation render keeps the Cycles/OptiX session alive; a render() call per frame
+# re-initialised the GPU every time (~8 s/frame on a 3090 regardless of samples).
+bpy.app.handlers.frame_change_pre.append(apply)
+sc.render.use_persistent_data = True
+sc.frame_start, sc.frame_end, sc.frame_step = a, b_ - 1, step
+sc.render.filepath = os.path.join(args.out, "#####")
+sc.render.use_file_extension = True
+t1 = time.time()
+bpy.ops.render.render(animation=True)
+n_done = len(range(a, b_, step))
 print(f"[galton] rendered {n_done} frames in {time.time() - t1:.0f}s ({(time.time() - t1) / max(1, n_done):.2f}s/frame)", flush=True)

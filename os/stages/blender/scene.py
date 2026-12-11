@@ -554,14 +554,20 @@ def apply(f):
 frames = JOB["frames"]
 os.makedirs(frames, exist_ok=True)
 start, end = JOB.get("start", 0), JOB.get("end") or TOTAL
-todo = JOB.get("only") or range(start, end)
+todo = JOB.get("only") or list(range(start, end))
 t0 = time.time()
-for f in todo:
-    scene.frame_set(f)
-    apply(f)
-    scene.render.filepath = os.path.join(frames, f"{f:05d}.jpg")
-    bpy.ops.render.render(write_still=True)
-    if (f - start) % 30 == 0:
-        el = time.time() - t0
-        print(f"[blender] frame {f}/{end} {el / max(1, f - start + 1):.2f}s/frame", flush=True)
-print(f"[blender] done {len(todo)} frames in {time.time() - t0:.1f}s", flush=True)
+contiguous = todo == list(range(todo[0], todo[-1] + 1))
+if contiguous:
+    # one animation render keeps the render session (and a GPU device) alive between frames
+    bpy.app.handlers.frame_change_pre.append(lambda sc_, *_: apply(sc_.frame_current))
+    scene.render.use_persistent_data = True
+    scene.frame_start, scene.frame_end = todo[0], todo[-1]
+    scene.render.filepath = os.path.join(frames, "#####")
+    bpy.ops.render.render(animation=True)
+else:
+    for f in todo:
+        scene.frame_set(f)
+        apply(f)
+        scene.render.filepath = os.path.join(frames, f"{f:05d}.jpg")
+        bpy.ops.render.render(write_still=True)
+print(f"[blender] done {len(todo)} frames in {time.time() - t0:.1f}s ({(time.time() - t0) / max(1, len(todo)):.2f}s/frame)", flush=True)

@@ -250,16 +250,25 @@ def camera_at(t):
 os.makedirs(args.out, exist_ok=True)
 spec = [int(x) for x in args.frames.split(":")] if args.frames else [0, N]
 a, b_, step = (spec + [1])[:3]
-t1 = time.time()
-n_done = 0
-for f in range(a, min(b_, N), step):
-    t = f / FPS
-    sc.frame_set(f + 1)
+b_ = min(b_, N)
+
+
+def apply(scene, *_):
+    t = (scene.frame_current - 1) / FPS
     arm.location = (0, fox_y(t), 0)
     camera_at(t)
-    sc.render.filepath = os.path.join(args.out, f"{f:05d}.jpg")
-    bpy.ops.render.render(write_still=True)
-    n_done += 1
-    if n_done % 30 == 1:
-        print(f"[fox] frame {f} {(time.time() - t1) / n_done:.2f}s/frame", flush=True)
+
+
+# frames are 1-based here because the NLA strips start at 1; files are numbered from 0
+bpy.app.handlers.frame_change_pre.append(apply)
+sc.render.use_persistent_data = True
+sc.frame_start, sc.frame_end, sc.frame_step = a + 1, b_, step
+sc.render.filepath = os.path.join(args.out, "tmp#####")
+t1 = time.time()
+bpy.ops.render.render(animation=True)
+for f in range(a + 1, b_ + 1, step):  # shift 1-based output to 0-based names
+    src = os.path.join(args.out, f"tmp{f:05d}.jpg")
+    if os.path.exists(src):
+        os.replace(src, os.path.join(args.out, f"{f - 1:05d}.jpg"))
+n_done = len(range(a, b_, step))
 print(f"[fox] rendered {n_done} frames in {time.time() - t1:.0f}s ({(time.time() - t1) / max(1, n_done):.2f}s/frame)", flush=True)
