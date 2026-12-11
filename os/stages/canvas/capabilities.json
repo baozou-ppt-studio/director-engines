@@ -1,0 +1,13 @@
+{
+  "id": "canvas",
+  "label": "Canvas 漫画小剧场（Chromium 无头逐帧）",
+  "runsIn": ["cloud", "desktop"],
+  "needs": ["playwright chromium", "ffmpeg"],
+  "deterministic": true,
+  "frameExact": true,
+  "camera": {"presets": ["wide", "two_shot", "medium", "over_shoulder", "closeup"], "movements": ["static", "push_in", "slow_push_in", "pull_out", "crash_zoom", "punch_in"], "shake": true},
+  "performance": {"emotions": ["neutral", "happy", "smug", "annoyed", "angry", "shock", "sad", "confused", "scared", "deadpan"], "lipFlap": true, "actions": ["idle", "stand"], "maxCast": 4},
+  "props": {"kind": "emoji glyph (Noto Color Emoji, SIL OFL)"},
+  "settings": ["office", "apartment", "bedroom", "street", "rooftop", "void"],
+  "license": {"commercial": true, "notes": "全部程序绘制；道具用 Noto Color Emoji 字体（OFL 1.1），可商用"}
+}
