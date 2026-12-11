@@ -1,0 +1,150 @@
+{
+ "version": "short/1",
+ "id": "fold-6-guess",
+ "title": "猜一个数",
+ "composition": "ExplainShort",
+ "targetSec": 30,
+ "music": {
+  "mood": "corporate-comic",
+  "bpm": 100,
+  "gain": 0.28
+ },
+ "voices": {
+  "vo": {
+   "engine": "kokoro",
+   "sid": 50
+  }
+ },
+ "segments": [
+  {
+   "type": "choice",
+   "question": "一张纸对折 42 次\n有多厚？",
+   "options": [
+    "一米",
+    "一座山",
+    "到月球"
+   ],
+   "answer": 2,
+   "lines": [
+    {
+     "by": "vo",
+     "text": "猜一个数。"
+    },
+    {
+     "by": "vo",
+     "text": "一张纸，对折42次，有多厚？"
+    },
+    {
+     "by": "vo",
+     "text": "一米？一座山？还是到月球？",
+     "pauseAfter": 1.6,
+     "sfx": "tick",
+     "say": "是一米，一座山，还是到月球？"
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "unit": "mm",
+   "steps": [
+    {
+     "n": 7,
+     "label": "笔记本",
+     "icon": "📓"
+    },
+    {
+     "n": 17,
+     "label": "四层楼",
+     "icon": "🏢"
+    },
+    {
+     "n": 27,
+     "label": "珠峰的 1.5 倍",
+     "icon": "🏔️"
+    },
+    {
+     "n": 42,
+     "label": "地月距离",
+     "icon": "🌕"
+    }
+   ],
+   "lines": [
+    {
+     "by": "vo",
+     "text": "答案：到月球。",
+     "reveal": true,
+     "sfx": "ding"
+    },
+    {
+     "by": "vo",
+     "text": "折7次，一个笔记本厚。",
+     "step": 0
+    },
+    {
+     "by": "vo",
+     "text": "17次，四层楼高。",
+     "step": 1
+    },
+    {
+     "by": "vo",
+     "text": "27次，13公里，比珠峰还高。",
+     "step": 2
+    },
+    {
+     "by": "vo",
+     "text": "42次，44万公里，超过地球到月亮的距离。",
+     "step": 3
+    }
+   ],
+   "base": 0.1
+  },
+  {
+   "type": "compare",
+   "rows": [
+    {
+     "label": "直觉",
+     "seq": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "label": "对折",
+     "seq": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "by": "vo",
+     "text": "人脑习惯一、二、三、四地数，"
+    },
+    {
+     "by": "vo",
+     "text": "可很多事是一、二、四、八。"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "text": "你的直觉没错\n它只是没学过**指数**",
+   "lines": [
+    {
+     "by": "vo",
+     "text": "你的直觉没错，它只是没学过指数。",
+     "sfx": "whoosh"
+    }
+   ]
+  }
+ ]
+}
