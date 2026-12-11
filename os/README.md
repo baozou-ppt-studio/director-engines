@@ -21,6 +21,14 @@ node os/cli.mjs make --brief "省钱" --stage canvas --out out/省钱
 # 用写好的剧本出片（推荐：让 Claude/Codex 按 `prompt` 的规则写 Story IR）
 node os/cli.mjs make os/examples/interview.story.json --out out/interview
 
+# 8 选 1：Agent 写好 8 个 Story IR 放进一个目录，按裁决文件（或 --judge llm）选出最好的
+node os/cli.mjs write --candidates os/examples/read-8pick1 --judge file:os/examples/read-8pick1.decisions.json --out out/read
+
+# 中文配音（离线，CPU）
+./os/audio/tts/fetch_models.sh
+DIRECTOR_TTS_CMD='python3 os/audio/tts/sherpa_tts.py --voice {voice} --emotion {emotion} --text {text} --out {out}' \
+  node os/cli.mjs make os/examples/read-phone.story.json --voice command --out out/read-phone
+
 # 只看打分
 node os/cli.mjs score out/*/write/candidates/*.json --stage gmod
 
@@ -42,10 +50,10 @@ node os/cli.mjs feedback learn
 |---|---|---|
 | 剧本 IR | `ir/story.mjs` | beat 有 `role`（hook/setup/escalate/turn/payoff/button）和 `tension` 0–10；台词带情绪；beat 可带 prop（emoji）、sfx、reaction、action |
 | 编剧 | `writer/` | 有 `ANTHROPIC_API_KEY` 或 `DIRECTOR_LLM_BASE_URL`（OpenAI 兼容，如 LiteLLM）时由模型写 N 个候选并按评审意见改一轮；没有时用三套模板结构（过度执行、得寸进尺、好消息坏消息）。`node os/cli.mjs prompt` 打印给 Agent 的写作规则 |
-| 评审 | `critic/` | 8 个维度打分并给出可执行的修改意见：开场钩子、三次升级且严格递增、反转、笑点回扣、时长与字数、两人对手戏和反应、可拍性、和已拍剧本的重复度。`stage-fit` 按片场能力卡判断"拍不拍得出来"；`tournament` 两两淘汰，可以换成 LLM 裁判 |
+| 评审 | `critic/` | 8 个维度打分并给出可执行的修改意见：开场钩子、三次升级且严格递增、反转、笑点回扣、时长与字数、两人对手戏和反应、可拍性、和已拍剧本的重复度。`stage-fit` 按片场能力卡判断"拍不拍得出来"；`tournament` 两两淘汰。规则分只能挡掉结构不合格的稿子：实测 8 篇合格稿全挤在 90–100 分，分不出好坏，所以决赛用 `--judge`：`llm`（模型裁判，正反顺序各问一次抵消位置偏差，意见不一致时用规则分）或 `file:decisions.json`（Agent 或人写的裁决，见 `examples/read-8pick1.decisions.json`） |
 | 导演 | `director/compile.mjs` | 显式镜头语法：开场不给全景、升级时景别随张力收紧、正反打 + 反应插入、反转处 0.5 秒静场、笑点急推 + 震屏、结尾拉回全景、180° 轴线 |
 | 片场 | `stages/*/capabilities.json` | 每个片场一张能力卡（能不能控镜头、有没有表情、跑在哪、能否商用）。Canvas：Chromium 无头逐帧，完全确定，可商用。GMod：编译成现有 Scene IR，时间轴对齐到帧，列出表情/道具等缺口 |
-| 声音 | `audio/` | 配音 provider：`babble`（游戏式拟声，云端可用）、`espeak`、`command`（接 CosyVoice 3 / Qwen3-TTS 等本地 TTS）、`files`（真人录音）。先配音再剪辑。音效程序合成；配乐按情绪生成编曲，同时写出 `score.mid`，可以在 GarageBand（garageband-mcp）里换音色再 `--music` 回填 |
+| 声音 | `audio/` | 配音 provider：`babble`（游戏式拟声，云端可用）、`espeak`、`command`（接本地 TTS；`audio/tts/sherpa_tts.py` 是云端 CPU 可跑的中文配音，Kokoro 字错率 3.3%，见 `audio/tts/README.md`；有 GPU 时换成 CosyVoice 3 / Qwen3-TTS）、`files`（真人录音）。先配音再剪辑。音效程序合成；配乐按情绪生成编曲，同时写出 `score.mid`，可以在 GarageBand（garageband-mcp）里换音色再 `--music` 回填 |
 | 后期 | `post/compose.mjs` | ASS 字幕（说话人颜色、笑点句放大）、响度 -14 LUFS、AAC 48k、faststart |
 | 回流 | `feedback/` | `log.jsonl` 记录平台数据，`learn` 用相关性小步调整评审权重 |
 

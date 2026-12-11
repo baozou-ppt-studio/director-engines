@@ -40,7 +40,7 @@ function config() {
 
 export const llmAvailable = () => Boolean(config());
 
-async function complete(system, user) {
+export async function complete(system, user) {
   const c = config();
   if (!c) throw new Error("no LLM configured (set ANTHROPIC_API_KEY or DIRECTOR_LLM_BASE_URL)");
   let res;

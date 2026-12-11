@@ -1,0 +1,178 @@
+{
+ "version": "story/1",
+ "id": "read-4-countdown",
+ "title": "三秒原则",
+ "logline": "她说已读超过三秒不回就分手，我们开始军备竞赛",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "g",
+   "name": "她",
+   "archetype": "straight",
+   "look": {
+    "color": "#ff6b8b"
+   }
+  },
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "fool",
+   "look": {
+    "color": "#4f8cff"
+   }
+  }
+ ],
+ "setting": {
+  "id": "apartment"
+ },
+ "music": {
+  "mood": "tense",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "g",
+     "text": "已读三秒不回，就分手。",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "那我不读。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "⏱️",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "g",
+     "text": "不读也算！",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "那我关机。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📴",
+   "sfx": "pop"
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "g",
+     "text": "关机算两次！",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "那我把手机寄你那。",
+     "emotion": "happy"
+    }
+   ],
+   "prop": "📦",
+   "sfx": "pop",
+   "reaction": {
+    "by": "g",
+    "emotion": "confused"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "g",
+     "text": "然后呢？",
+     "emotion": "confused"
+    },
+    {
+     "by": "b",
+     "text": "你发的消息你自己读。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "impact"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "g",
+     "text": "……那我回我自己？",
+     "emotion": "shock"
+    },
+    {
+     "by": "b",
+     "text": "三秒内哦。",
+     "emotion": "happy"
+    }
+   ],
+   "prop": "🌀",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "g",
+    "emotion": "deadpan"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 10,
+   "lines": [
+    {
+     "by": "g",
+     "text": "我已读不回我自己了！",
+     "emotion": "shock"
+    },
+    {
+     "by": "b",
+     "text": "分手吧，你和你。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "💔",
+   "sfx": "impact"
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "g",
+     "text": "……那我们呢？",
+     "emotion": "sad"
+    },
+    {
+     "by": "b",
+     "text": "我们没吵过。",
+     "emotion": "happy"
+    }
+   ],
+   "sfx": "ding"
+  }
+ ]
+}

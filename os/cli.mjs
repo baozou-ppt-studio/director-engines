@@ -7,6 +7,7 @@ import {assertStory} from "./ir/story.mjs";
 import {scoreStory, loadWeights} from "./critic/score.mjs";
 import {stageFit} from "./critic/stage-fit.mjs";
 import {tournament} from "./critic/tournament.mjs";
+import {pickJudge} from "./critic/judge.mjs";
 import {templateCandidates} from "./writer/templates.mjs";
 import {llmAvailable, llmCandidates, llmRevise, WRITER_RULES} from "./writer/llm.mjs";
 import {compileStory, storyLines} from "./director/compile.mjs";
@@ -60,7 +61,12 @@ async function cmdWrite(o) {
   const n = Number(o.n || 8);
   const hist = await history();
   let candidates;
-  if (llmAvailable() && !o.offline) {
+  if (o.candidates) {
+    // agent- or human-written Story IRs: score and judge them, write nothing new
+    const files = (await fs.readdir(o.candidates)).filter((f) => f.endsWith(".json")).sort();
+    candidates = await Promise.all(files.map((f) => readJson(path.join(o.candidates, f))));
+    log(`judging ${candidates.length} candidates from ${o.candidates}`);
+  } else if (llmAvailable() && !o.offline) {
     log(`asking LLM for ${n} candidates…`);
     candidates = await llmCandidates({brief: o.brief || o.topic || "职场", n});
   } else {
@@ -73,7 +79,10 @@ async function cmdWrite(o) {
     scored.push({story, score: await scoreWithStage(story, o.stage, hist)});
   }
   scored.sort((a, b) => b.score.total - a.score.total);
-  const {winner, log: bracket} = await tournament(scored);
+  const missing = [];
+  const judge = await pickJudge(o.judge, {log, missing});
+  const {winner, log: bracket} = await tournament(scored, judge);
+  if (missing.length) log(`judge file had no decision for ${missing.length} pair(s), critic decided: ${missing.join(", ")}`);
   let best = winner.story;
   if (llmAvailable() && !o.offline && winner.score.notes.length) {
     log("revising winner with critic notes…");
@@ -85,7 +94,7 @@ async function cmdWrite(o) {
   }
   for (const [i, s] of scored.entries()) await writeJson(path.join(out, "candidates", `${String(i + 1).padStart(2, "0")}-${s.story.id}.json`), s.story);
   await writeJson(path.join(out, "story.json"), best);
-  const report = {winner: best.id, bracket, ranking: scored.map((s) => ({id: s.story.id, title: s.story.title, total: s.score.total, durationSec: s.score.durationSec, parts: s.score.parts, notes: s.score.notes}))};
+  const report = {winner: best.id, judge: o.judge || "critic", bracket, criticPairsWithoutDecision: missing, ranking: scored.map((s) => ({id: s.story.id, title: s.story.title, total: s.score.total, durationSec: s.score.durationSec, parts: s.score.parts, notes: s.score.notes}))};
   await writeJson(path.join(out, "ranking.json"), report);
   console.log(JSON.stringify({ok: true, story: path.join(out, "story.json"), winner: best.id, top: report.ranking.slice(0, 3).map((r) => `${r.total}  ${r.id}`)}, null, 2));
   return path.join(out, "story.json");
@@ -177,7 +186,7 @@ const commands = {
 };
 if (!commands[cmd]) {
   console.error(`usage: node os/cli.mjs <command>
-  write  --brief "选题" [--n 8] [--stage canvas] [--format overdo|ladder|report] [--out dir]
+  write  --brief "选题" [--n 8] [--stage canvas] [--format overdo|ladder|report] [--candidates dir] [--judge critic|llm|file:decisions.json] [--out dir]
   score  story.json... [--stage canvas|gmod]
   direct story.json [--out shot.json]
   shoot  shot.json --stage canvas|gmod [--out file]

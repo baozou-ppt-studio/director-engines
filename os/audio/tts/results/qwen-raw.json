@@ -1,0 +1,242 @@
+[
+ {
+  "id": "qwen_f-00",
+  "voice": "qwen_f",
+  "text": "向日葵的种子，为什么排得这么好看？",
+  "synthSec": 3.085,
+  "audioSec": 2.72,
+  "hyp": "向日葵的种子为什么排的这么好看",
+  "cer": 0.067,
+  "f0": 331
+ },
+ {
+  "id": "qwen_f-01",
+  "voice": "qwen_f",
+  "text": "如果每颗种子都转一个「整齐」的角度，它们会排成直线，留下大片空隙。",
+  "synthSec": 8.432,
+  "audioSec": 7.2,
+  "hyp": "如果每颗种子都转一个整齐的角度他们会排成直线留下大片空隙",
+  "cer": 0.036,
+  "f0": 238
+ },
+ {
+  "id": "qwen_f-02",
+  "voice": "qwen_f",
+  "text": "自然选的角度是137.5°，也就是黄金角。",
+  "synthSec": 5.512,
+  "audioSec": 4.8,
+  "hyp": "自然选的角度是一百三十七点五度也就是黄金角",
+  "cer": 0.0,
+  "f0": 238
+ },
+ {
+  "id": "qwen_f-03",
+  "voice": "qwen_f",
+  "text": "最不整齐的数，排出了最整齐的花。",
+  "synthSec": 6.717,
+  "audioSec": 5.92,
+  "hyp": "最不整齐的树排出了最整齐的花",
+  "cer": 0.071,
+  "f0": 218
+ },
+ {
+  "id": "qwen_f-04",
+  "voice": "qwen_f",
+  "text": "请用三个字介绍你自己。",
+  "synthSec": 2.366,
+  "audioSec": 2.16,
+  "hyp": "请用三个字介绍你自己",
+  "cer": 0.0,
+  "f0": 324
+ },
+ {
+  "id": "qwen_f-05",
+  "voice": "qwen_f",
+  "text": "完美。用沉默报一下期望薪资。",
+  "synthSec": 5.411,
+  "audioSec": 4.64,
+  "hyp": "完美用沉默报一下期望薪资",
+  "cer": 0.0,
+  "f0": 273
+ },
+ {
+  "id": "qwen_f-06",
+  "voice": "qwen_f",
+  "text": "这段沉默，两万。",
+  "synthSec": 2.282,
+  "audioSec": 2.08,
+  "hyp": "这段沉默两万",
+  "cer": 0.0,
+  "f0": 189
+ },
+ {
+  "id": "qwen_f-07",
+  "voice": "qwen_f",
+  "text": "等等，你到底是谁？",
+  "synthSec": 1.783,
+  "audioSec": 1.6,
+  "hyp": "等等你到底是谁",
+  "cer": 0.0,
+  "f0": 229
+ },
+ {
+  "id": "qwen_f-08",
+  "voice": "qwen_f",
+  "text": "我也是来面试的。",
+  "synthSec": 1.533,
+  "audioSec": 1.36,
+  "hyp": "我也是来面试的",
+  "cer": 0.0,
+  "f0": 253
+ },
+ {
+  "id": "qwen_f-09",
+  "voice": "qwen_f",
+  "text": "行长说这笔钱还是要还的，银行不是慈善机构。",
+  "synthSec": 7.171,
+  "audioSec": 6.32,
+  "hyp": "兴学有钱这笔钱还是要还的银行不是慈善机构",
+  "cer": 0.211,
+  "f0": 320
+ },
+ {
+  "id": "qwen_f-10",
+  "voice": "qwen_f",
+  "text": "今天的AI，明天的PPT，后天的KPI。",
+  "synthSec": 4.259,
+  "audioSec": 3.92,
+  "hyp": "今天的 ai 明天的 ppt 后天的 kpi",
+  "cer": 0.0,
+  "f0": 233
+ },
+ {
+  "id": "qwen_f-11",
+  "voice": "qwen_f",
+  "text": "哎呀，你这人怎么这样啊！",
+  "synthSec": 2.188,
+  "audioSec": 2.0,
+  "hyp": "哎呀你这人怎么这样啊",
+  "cer": 0.0,
+  "f0": 358
+ },
+ {
+  "id": "qwen_m-00",
+  "voice": "qwen_m",
+  "text": "向日葵的种子，为什么排得这么好看？",
+  "synthSec": 3.834,
+  "audioSec": 3.52,
+  "hyp": "向日葵的种子为什么排的这么好看",
+  "cer": 0.067,
+  "f0": 176
+ },
+ {
+  "id": "qwen_m-01",
+  "voice": "qwen_m",
+  "text": "如果每颗种子都转一个「整齐」的角度，它们会排成直线，留下大片空隙。",
+  "synthSec": 8.192,
+  "audioSec": 7.36,
+  "hyp": "如果每颗种子都转一个整齐的角度他们会排成直线留下大片空隙",
+  "cer": 0.036,
+  "f0": 206
+ },
+ {
+  "id": "qwen_m-02",
+  "voice": "qwen_m",
+  "text": "自然选的角度是137.5°，也就是黄金角。",
+  "synthSec": 5.588,
+  "audioSec": 4.96,
+  "hyp": "自然选的角度是一百三十七点五度也就是黄金角",
+  "cer": 0.0,
+  "f0": 126
+ },
+ {
+  "id": "qwen_m-03",
+  "voice": "qwen_m",
+  "text": "最不整齐的数，排出了最整齐的花。",
+  "synthSec": 4.136,
+  "audioSec": 3.68,
+  "hyp": "最不整齐的树排出了最整齐的花",
+  "cer": 0.071,
+  "f0": 163
+ },
+ {
+  "id": "qwen_m-04",
+  "voice": "qwen_m",
+  "text": "请用三个字介绍你自己。",
+  "synthSec": 3.227,
+  "audioSec": 2.96,
+  "hyp": "请用三个字介绍你自己",
+  "cer": 0.0,
+  "f0": 194
+ },
+ {
+  "id": "qwen_m-05",
+  "voice": "qwen_m",
+  "text": "完美。用沉默报一下期望薪资。",
+  "synthSec": 4.345,
+  "audioSec": 4.0,
+  "hyp": "完美用沉默报一下期望薪资",
+  "cer": 0.0,
+  "f0": 149
+ },
+ {
+  "id": "qwen_m-06",
+  "voice": "qwen_m",
+  "text": "这段沉默，两万。",
+  "synthSec": 2.293,
+  "audioSec": 2.08,
+  "hyp": "这段沉默两万",
+  "cer": 0.0,
+  "f0": 253
+ },
+ {
+  "id": "qwen_m-07",
+  "voice": "qwen_m",
+  "text": "等等，你到底是谁？",
+  "synthSec": 2.109,
+  "audioSec": 1.92,
+  "hyp": "等等你到底是谁",
+  "cer": 0.0,
+  "f0": 140
+ },
+ {
+  "id": "qwen_m-08",
+  "voice": "qwen_m",
+  "text": "我也是来面试的。",
+  "synthSec": 2.14,
+  "audioSec": 1.92,
+  "hyp": "我也是来面试的",
+  "cer": 0.0,
+  "f0": 218
+ },
+ {
+  "id": "qwen_m-09",
+  "voice": "qwen_m",
+  "text": "行长说这笔钱还是要还的，银行不是慈善机构。",
+  "synthSec": 6.988,
+  "audioSec": 6.48,
+  "hyp": "行长说这笔钱还是要还的银行不是慈善机构",
+  "cer": 0.0,
+  "f0": 146
+ },
+ {
+  "id": "qwen_m-10",
+  "voice": "qwen_m",
+  "text": "今天的AI，明天的PPT，后天的KPI。",
+  "synthSec": 7.679,
+  "audioSec": 7.04,
+  "hyp": "今天的 ai 明天的 ppt 后天的 kpi",
+  "cer": 0.0,
+  "f0": 247
+ },
+ {
+  "id": "qwen_m-11",
+  "voice": "qwen_m",
+  "text": "哎呀，你这人怎么这样啊！",
+  "synthSec": 3.513,
+  "audioSec": 3.12,
+  "hyp": "哎呀你这人怎么这样啊",
+  "cer": 0.0,
+  "f0": 220
+ }
+]

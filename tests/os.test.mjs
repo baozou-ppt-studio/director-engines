@@ -133,3 +133,20 @@ test("e2e: canvas make renders a playable MP4 with audio", {skip: !canRender || 
   const probe = execFileSync("ffprobe", ["-v", "error", "-show_entries", "stream=codec_type", "-of", "csv=p=0", path.join(out, "final.mp4")]).toString();
   assert.ok(probe.includes("video") && probe.includes("audio"));
 });
+
+test("file judge follows recorded decisions and falls back to the critic", async () => {
+  const {fileJudge, criticJudge} = await import("../os/critic/judge.mjs");
+  const fsm = await import("node:fs/promises");
+  const os = await import("node:os");
+  const pathm = await import("node:path");
+  const f = pathm.join(await fsm.mkdtemp(pathm.join(os.tmpdir(), "judge-")), "d.json");
+  await fsm.writeFile(f, JSON.stringify({decisions: {"a|b": {winner: "b", reason: "x"}}}));
+  const e = (id, total) => ({story: {id}, score: {total}});
+  const missing = [];
+  const judge = await fileJudge(f, {missing});
+  assert.equal(await judge(e("a", 90), e("b", 80)), 1);
+  assert.equal(await judge(e("b", 80), e("a", 90)), 0);
+  assert.equal(await judge(e("c", 70), e("d", 95)), 1);
+  assert.deepEqual(missing, ["c|d"]);
+  assert.equal(await criticJudge(e("x", 99), e("y", 98)), 0);
+});
