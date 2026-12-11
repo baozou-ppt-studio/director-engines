@@ -1,1 +1,2 @@
 40-blender.sh
+42-fox.sh
