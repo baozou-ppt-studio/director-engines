@@ -1,0 +1,122 @@
+[
+ {
+  "id": "cosy_f-00",
+  "voice": "cosy_f",
+  "text": "向日葵的种子，为什么排得这么好看？",
+  "synthSec": 1.864,
+  "audioSec": 4.32,
+  "hyp": "向日葵的种子为什么排的这么好看",
+  "cer": 0.067,
+  "f0": 267
+ },
+ {
+  "id": "cosy_f-01",
+  "voice": "cosy_f",
+  "text": "如果每颗种子都转一个整齐的角度，它们会排成直线，留下大片空隙。",
+  "synthSec": 2.404,
+  "audioSec": 6.6,
+  "hyp": "如果每颗种子都转一个整齐的角度他们会排成直线留下大片空隙",
+  "cer": 0.036,
+  "f0": 242
+ },
+ {
+  "id": "cosy_f-02",
+  "voice": "cosy_f",
+  "text": "自然选的角度是137.5度，也就是黄金角。",
+  "synthSec": 2.118,
+  "audioSec": 5.68,
+  "hyp": "自然选的角度是一三七五度也就是黄金角",
+  "cer": 0.143,
+  "f0": 270
+ },
+ {
+  "id": "cosy_f-03",
+  "voice": "cosy_f",
+  "text": "最不整齐的数，排出了最整齐的花。",
+  "synthSec": 1.488,
+  "audioSec": 3.52,
+  "hyp": "最不整齐的数排出了最整齐的花",
+  "cer": 0.0,
+  "f0": 235
+ },
+ {
+  "id": "cosy_f-04",
+  "voice": "cosy_f",
+  "text": "请用三个字介绍你自己。",
+  "synthSec": 1.069,
+  "audioSec": 2.36,
+  "hyp": "请用三个字介绍你自己",
+  "cer": 0.0,
+  "f0": 261
+ },
+ {
+  "id": "cosy_f-05",
+  "voice": "cosy_f",
+  "text": "完美。用沉默报一下期望薪资。",
+  "synthSec": 1.415,
+  "audioSec": 3.52,
+  "hyp": "完美用沉默报一下期望薪资",
+  "cer": 0.0,
+  "f0": 245
+ },
+ {
+  "id": "cosy_f-06",
+  "voice": "cosy_f",
+  "text": "这段沉默，两万。",
+  "synthSec": 1.202,
+  "audioSec": 2.6,
+  "hyp": "这段沉默两问",
+  "cer": 0.167,
+  "f0": 250
+ },
+ {
+  "id": "cosy_f-07",
+  "voice": "cosy_f",
+  "text": "等等，你到底是谁？",
+  "synthSec": 0.892,
+  "audioSec": 1.72,
+  "hyp": "等等你到底是谁",
+  "cer": 0.0,
+  "f0": 261
+ },
+ {
+  "id": "cosy_f-08",
+  "voice": "cosy_f",
+  "text": "我也是来面试的。",
+  "synthSec": 0.798,
+  "audioSec": 1.4,
+  "hyp": "我也是来面试的",
+  "cer": 0.0,
+  "f0": 253
+ },
+ {
+  "id": "cosy_f-09",
+  "voice": "cosy_f",
+  "text": "行长说这笔钱还是要环的，银行不是慈善机构。",
+  "synthSec": 1.913,
+  "audioSec": 5.04,
+  "hyp": "行长说这笔钱还是要还的银行不是慈善机构",
+  "cer": 0.0,
+  "f0": 239
+ },
+ {
+  "id": "cosy_f-10",
+  "voice": "cosy_f",
+  "text": "今天的 A I ，明天的 P P T ，后天的 K P I 。",
+  "synthSec": 1.58,
+  "audioSec": 3.64,
+  "hyp": "今天的 ai 明天的 ppt 后天的 kpi",
+  "cer": 0.0,
+  "f0": 304
+ },
+ {
+  "id": "cosy_f-11",
+  "voice": "cosy_f",
+  "text": "哎呀，你这人怎么这样啊！",
+  "synthSec": 1.275,
+  "audioSec": 2.72,
+  "hyp": "哎呀你这人怎么这样啊",
+  "cer": 0.0,
+  "f0": 298
+ }
+]
