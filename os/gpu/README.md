@@ -16,3 +16,11 @@ vastai destroy instance <instance_id> -y               # 用完马上销毁
 - 作业：`10-setup.sh` 建四个 venv（CosyVoice / Qwen3-TTS / ScriptAgent / ASR）并下模型；`20`、`25` 跑 TTS 测试与黄金角旁白；`31`、`32` 跑 ScriptAgent。
 
 2026-12-11 实测：RTX 6000 Ada 48 GB，$0.56–0.65/h；开机到出完所有结果约 35 分钟，总花费约 $0.9。结果见 `os/audio/tts/README.md` 和 `os/examples/read-phone.scriptagent.json`。
+
+## 生图 / 视频（2026-12-11，作业 40–49，`gen.py`）
+
+RTX 4090 48 GB（$0.67/h），diffusers 主干版：
+- Z-Image-Turbo（Apache-2.0）896×1600：7 s/张，22.5 GB。FLUX.1-schnell 在 HF 是 gated，租机无 token 下不了。
+- LTX-Video 2B（仓库根目录的 diffusers 版）512×896×121 帧：30 s/条，但质量差。
+- Wan2.2-TI2V-5B 704×1280×121 帧 文生/图生：约 450 s/条；必须 `vae.enable_tiling()` + `enable_model_cpu_offload()`，否则 VAE 解码在 48 GB 上也 OOM。
+- `hf download` 多个 pattern 要各写一个 `--include`。`vastai logs --tail` 超过约 11000 行会超时，回传大文件要分次取。
