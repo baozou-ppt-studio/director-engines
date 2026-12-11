@@ -1,0 +1,89 @@
+{
+ "version": "short/1",
+ "id": "fold-2-you-cant",
+ "title": "你折不过 8 次",
+ "composition": "ExplainShort",
+ "targetSec": 30,
+ "music": {
+  "mood": "tense",
+  "bpm": 96,
+  "gain": 0.26
+ },
+ "voices": {
+  "vo": {
+   "engine": "kokoro",
+   "sid": 90
+  }
+ },
+ "segments": [
+  {
+   "type": "fold",
+   "maxFolds": 7,
+   "lines": [
+    {
+     "by": "vo",
+     "text": "拿出一张纸。你折不过8次。",
+     "sfx": "impact"
+    },
+    {
+     "by": "vo",
+     "text": "不信？现在就试。",
+     "pauseAfter": 0.4
+    },
+    {
+     "by": "vo",
+     "text": "每折一次，厚度翻倍，面积减半。",
+     "fold": 3
+    },
+    {
+     "by": "vo",
+     "text": "第7次，128层，厚得快赶上宽了。",
+     "fold": 7
+    }
+   ]
+  },
+  {
+   "type": "record",
+   "year": "2002",
+   "count": 12,
+   "length": "1.2 公里",
+   "lines": [
+    {
+     "by": "vo",
+     "text": "2002年，一个美国高中生，",
+     "sfx": "whoosh"
+    },
+    {
+     "by": "vo",
+     "text": "用一卷1.2公里长的纸，折到了12次。"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "base": 12,
+   "factor": 4,
+   "lines": [
+    {
+     "by": "vo",
+     "text": "她还算出：每多折一次，纸要长约4倍。"
+    },
+    {
+     "by": "vo",
+     "text": "折第13次？要将近5公里。"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "text": "翻倍的另一面\n是**代价**也在翻倍",
+   "lines": [
+    {
+     "by": "vo",
+     "text": "翻倍的另一面，是代价也在翻倍。",
+     "sfx": "whoosh"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "version": "short/1",
+ "id": "alarm-1-groupchat",
+ "title": "闹钟群聊",
+ "composition": "ChatShort",
+ "targetSec": 30,
+ "music": {
+  "mood": "bouncy-comic",
+  "bpm": 118,
+  "gain": 0.32
+ },
+ "voices": {
+  "a700": {
+   "engine": "kokoro",
+   "sid": 90
+  },
+  "a705": {
+   "engine": "kokoro",
+   "sid": 3
+  },
+  "a710": {
+   "engine": "kokoro",
+   "sid": 60
+  },
+  "a715": {
+   "engine": "kokoro",
+   "sid": 20
+  },
+  "a720": {
+   "engine": "kokoro",
+   "sid": 70
+  },
+  "a725": {
+   "engine": "kokoro",
+   "sid": 45
+  },
+  "a730": {
+   "engine": "kokoro",
+   "sid": 80
+  },
+  "him": {
+   "engine": "kokoro",
+   "sid": 95,
+   "speed": 1.1
+  }
+ },
+ "chat": {
+  "group": "叫醒他",
+  "hook": "七个闹钟，建了个群",
+  "members": {
+   "a700": {
+    "name": "7:00",
+    "color": "#ff6b6b"
+   },
+   "a705": {
+    "name": "7:05",
+    "color": "#ffa94d"
+   },
+   "a710": {
+    "name": "7:10",
+    "color": "#ffd43b"
+   },
+   "a715": {
+    "name": "7:15",
+    "color": "#69db7c"
+   },
+   "a720": {
+    "name": "7:20",
+    "color": "#4dabf7"
+   },
+   "a725": {
+    "name": "7:25",
+    "color": "#9775fa"
+   },
+   "a730": {
+    "name": "7:30",
+    "color": "#f783ac"
+   },
+   "him": {
+    "name": "他",
+    "color": "#adb5bd",
+    "self": false
+   }
+  }
+ },
+ "segments": [
+  {
+   "type": "chat",
+   "lines": [
+    {
+     "by": "a700",
+     "text": "我响了。他按了。",
+     "clock": "7:00"
+    },
+    {
+     "by": "a705",
+     "text": "我也响了。他说，再睡五分钟。",
+     "clock": "7:05"
+    },
+    {
+     "by": "a710",
+     "text": "五分钟到了。他又说了一遍五分钟。",
+     "clock": "7:10"
+    },
+    {
+     "by": "a715",
+     "text": "换策略，我放公鸡打鸣。",
+     "clock": "7:15",
+     "sfx": "rooster"
+    },
+    {
+     "by": "a720",
+     "text": "没用。他把手机扣过去了。",
+     "clock": "7:20"
+    },
+    {
+     "by": "a725",
+     "text": "兄弟们，我是倒数第二个，压力很大。",
+     "clock": "7:25",
+     "emotion": "scared"
+    },
+    {
+     "by": "a730",
+     "text": "别慌。我不响。",
+     "clock": "7:30",
+     "emotion": "deadpan"
+    }
+   ]
+  },
+  {
+   "type": "dm",
+   "lines": [
+    {
+     "by": "a730",
+     "text": "我直接用他的手机，给他领导发了个「在吗」。",
+     "clock": "7:30",
+     "dm": {
+      "to": "王总",
+      "msg": "在吗",
+      "typing": true
+     },
+     "pauseAfter": 1.5
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "lines": [
+    {
+     "by": "him",
+     "text": "我醒了！！",
+     "clock": "7:31",
+     "emotion": "shock"
+    },
+    {
+     "by": "a700",
+     "text": "群公告：明天继续。",
+     "clock": "7:31",
+     "notice": true
+    }
+   ]
+  }
+ ],
+ "leadSec": 1.5
+}
