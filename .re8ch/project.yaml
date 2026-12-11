@@ -1,0 +1,22 @@
+apiVersion: governance.re8ch.com/v1alpha1
+kind: ProjectBinding
+metadata:
+  name: director-engines
+spec:
+  parent:
+    catalog: baozou-ppt-studio
+    repository: git@gitlab.com:reachievellc/service-backend.git
+    catalogPath: catalogs/baozou-ppt-studio/modules/director-engines
+    submodulePath: catalogs/baozou-ppt-studio/modules/director-engines/source
+  identity:
+    maintainerAddress: director-engines-maintain@phonaid.com
+    accountClass: project-maintainer
+    googleWorkspacePolicy: eligible
+  workspace:
+    name: director-engines-maintain
+    oneActivePerAccount: true
+    branchPrefix: workspace/director-engines-maintain/
+  contract:
+    transport: branch-pull-request
+    completion: pull-request-closed
+    evidenceAuthority: kubernetes
