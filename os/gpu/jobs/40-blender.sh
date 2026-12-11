@@ -1,8 +1,9 @@
 # Blender stage on GPU: Cycles (OptiX) renders of the Galton short and the read-phone Shot IR.
 set -x
+export UV_HTTP_TIMEOUT=120
 apt-get install -y -qq libegl1 libgl1 libxkbcommon0 libsm6 libxi6 libxrender1 libxxf86vm1 libxfixes3 >/dev/null 2>&1
 cd /work && [ -d bl ] || uv venv -q bl --python 3.13
-. /work/bl/bin/activate && uv pip install -q bpy numpy
+. /work/bl/bin/activate && (timeout 900 uv pip install bpy numpy 2>&1 | tail -3)
 python -c "import bpy;print(bpy.app.version_string)"
 B=/work/repo/os/stages/blender
 mkdir -p /work/out
