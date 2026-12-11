@@ -29,7 +29,14 @@ def pipe(kind):
     elif kind == "ltx":
         from diffusers import LTXPipeline
         p = LTXPipeline.from_pretrained(f"{M}/ltx", torch_dtype=torch.bfloat16)
-    p.enable_model_cpu_offload() if os.environ.get("OFFLOAD") else p.to("cuda")
+    if kind.startswith("wan"):  # 704x1280x121 fp32 VAE decode OOMs a 48 GB card: tile it and offload idle parts
+        try:
+            p.vae.enable_tiling()
+        except Exception as e:
+            print("@@ no vae tiling", e)
+        p.enable_model_cpu_offload()
+    else:
+        p.enable_model_cpu_offload() if os.environ.get("OFFLOAD") else p.to("cuda")
     pipes[kind] = p
     return p
 

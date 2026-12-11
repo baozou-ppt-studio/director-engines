@@ -7,3 +7,4 @@
 46-videos.sh
 47-i2v.sh
 48-i2v-code.sh
+49-wan-t2v.sh
