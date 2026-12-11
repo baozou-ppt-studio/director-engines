@@ -23,7 +23,7 @@ for k, p in prompts.items():
         text = proc.apply_chat_template(msgs, add_generation_prompt=True, tokenize=False)
         inp = proc(text=text, return_tensors="pt").to(model.device)
         t0 = time.time()
-        ids = model.generate(**inp, return_audio=False, max_new_tokens=6144, do_sample=True, temperature=0.7, top_p=0.9)
+        ids = model.generate(**inp, return_audio=False, thinker_max_new_tokens=6144, max_new_tokens=6144, do_sample=True, temperature=0.7, top_p=0.9)
         res = proc.batch_decode(ids[:, inp["input_ids"].shape[1]:], skip_special_tokens=True)[0]
         dt = time.time() - t0; ntok = ids.shape[1] - inp["input_ids"].shape[1]
         out["runs"].append({"prompt": k, "sample": s, "sec": round(dt, 1), "tokens": int(ntok), "text": res})

@@ -6,3 +6,4 @@
 21-resend.sh
 22-resend.sh
 31-scriptagent.sh
+32-scriptagent-full.sh
