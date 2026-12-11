@@ -4,4 +4,5 @@
 30-scriptagent.sh
 25-cosy.sh
 21-resend.sh
+22-resend.sh
 31-scriptagent.sh

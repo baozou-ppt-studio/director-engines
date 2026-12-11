@@ -1,3 +1,4 @@
+source os/gpu/lib.sh
 set -x
 uv pip install -q -p /work/venv-sa pillow torchvision 2>&1 | tail -3
 mkdir -p /work/out/sa
