@@ -1,0 +1,178 @@
+{
+ "version": "story/1",
+ "id": "read-7-detective",
+ "title": "已读侦探",
+ "logline": "朋友把对方的已读不回分析成一部悬疑片",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "fool",
+   "look": {
+    "color": "#4f8cff"
+   }
+  },
+  {
+   "id": "f",
+   "name": "闺蜜",
+   "archetype": "schemer",
+   "look": {
+    "color": "#b18cff"
+   }
+  }
+ ],
+ "setting": {
+  "id": "street"
+ },
+ "music": {
+  "mood": "tense",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "他已读，没回。",
+     "emotion": "sad"
+    },
+    {
+     "by": "f",
+     "text": "几点读的？",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "🔍",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "十一点零三。",
+     "emotion": "confused"
+    },
+    {
+     "by": "f",
+     "text": "零三，他在犹豫。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "🕚",
+   "sfx": "pop"
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "b",
+     "text": "犹豫什么？",
+     "emotion": "scared"
+    },
+    {
+     "by": "f",
+     "text": "他头像换成了海。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "🌊",
+   "sfx": "pop",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "海是什么意思？",
+     "emotion": "scared"
+    },
+    {
+     "by": "f",
+     "text": "他想离开你，去远方。",
+     "emotion": "sad"
+    }
+   ],
+   "prop": "✈️",
+   "sfx": "impact"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "可他是我老板。",
+     "emotion": "confused"
+    },
+    {
+     "by": "f",
+     "text": "……你发的什么？",
+     "emotion": "shock"
+    }
+   ],
+   "prop": "📄",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "f",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "b",
+     "text": "辞职信。",
+     "emotion": "deadpan"
+    },
+    {
+     "by": "f",
+     "text": "那他是想挽留你去远方团建。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "✈️",
+   "sfx": "impact"
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "b",
+     "text": "他回了：批了。",
+     "emotion": "shock"
+    }
+   ],
+   "prop": "✅",
+   "sfx": "ding",
+   "reaction": {
+    "by": "f",
+    "emotion": "deadpan"
+   }
+  }
+ ]
+}

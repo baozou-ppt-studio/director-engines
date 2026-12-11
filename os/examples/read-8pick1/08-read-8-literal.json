@@ -1,0 +1,174 @@
+{
+ "version": "story/1",
+ "id": "read-8-literal",
+ "title": "已读",
+ "logline": "我只回已读两个字，她终于明白了",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "g",
+   "name": "她",
+   "archetype": "straight",
+   "look": {
+    "color": "#ff6b8b"
+   }
+  },
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "fool",
+   "look": {
+    "color": "#4f8cff"
+   }
+  }
+ ],
+ "setting": {
+  "id": "apartment"
+ },
+ "music": {
+  "mood": "bouncy-comic",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "g",
+     "text": "你为什么只回已读两个字？",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "已读。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "g",
+     "text": "你说话！",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "已读。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "💢",
+   "sfx": "pop"
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "g",
+     "text": "我们分手吧！",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "已读。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "💔",
+   "sfx": "impact",
+   "reaction": {
+    "by": "g",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "g",
+     "text": "你是不是被盗号了？",
+     "emotion": "scared"
+    },
+    {
+     "by": "b",
+     "text": "已读。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "🕵️",
+   "sfx": "pop"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "g",
+     "text": "……你是自动回复？",
+     "emotion": "shock"
+    },
+    {
+     "by": "b",
+     "text": "本人去爬山了。",
+     "emotion": "happy"
+    }
+   ],
+   "prop": "⛰️",
+   "sfx": "scratch"
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "g",
+     "text": "那分手是谁收的？",
+     "emotion": "shock"
+    },
+    {
+     "by": "b",
+     "text": "已读。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "impact",
+   "reaction": {
+    "by": "g",
+    "emotion": "deadpan"
+   }
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "g",
+     "text": "等你下山，你已读完了。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "⛰️",
+   "sfx": "ding"
+  }
+ ]
+}

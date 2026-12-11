@@ -7,8 +7,8 @@
   "bin": {"director": "os/cli.mjs"},
   "scripts": {
     "director": "node os/cli.mjs",
-    "test": "node --test tests/",
-    "test:fast": "SKIP_RENDER=1 node --test tests/"
+    "test": "node --test tests/*.test.mjs",
+    "test:fast": "SKIP_RENDER=1 node --test tests/*.test.mjs"
   },
   "optionalDependencies": {"playwright": "^1.50.0"}
 }

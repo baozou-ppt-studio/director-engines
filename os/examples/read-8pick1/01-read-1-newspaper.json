@@ -1,0 +1,182 @@
+{
+ "version": "story/1",
+ "id": "read-1-newspaper",
+ "title": "回在报上",
+ "logline": "已读不回三小时，因为我把回复写成了投稿",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "g",
+   "name": "她",
+   "archetype": "straight",
+   "look": {
+    "color": "#ff6b8b"
+   }
+  },
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "fool",
+   "look": {
+    "color": "#4f8cff"
+   }
+  }
+ ],
+ "setting": {
+  "id": "apartment"
+ },
+ "music": {
+  "mood": "bouncy-comic",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "g",
+     "text": "已读不回，三小时。",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "我在想怎么回。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "g",
+     "text": "想了三小时？",
+     "emotion": "annoyed"
+    },
+    {
+     "by": "b",
+     "text": "草稿写了两千字。",
+     "emotion": "happy"
+    }
+   ],
+   "prop": "📝",
+   "sfx": "pop"
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "g",
+     "text": "那你发啊！",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "太长，我拿去投稿了。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "✉️",
+   "sfx": "pop",
+   "reaction": {
+    "by": "g",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "g",
+     "text": "然后呢？",
+     "emotion": "confused"
+    },
+    {
+     "by": "b",
+     "text": "编辑说下周见报。",
+     "emotion": "happy"
+    }
+   ],
+   "prop": "🗞️",
+   "sfx": "impact"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "g",
+     "text": "我得买报纸看回复？",
+     "emotion": "shock"
+    },
+    {
+     "by": "b",
+     "text": "我给你订了一年。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "💰",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "g",
+    "emotion": "deadpan"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "g",
+     "text": "这就是你的已读不回？",
+     "emotion": "angry"
+    },
+    {
+     "by": "b",
+     "text": "已读，回在报上。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📰",
+   "sfx": "impact",
+   "reaction": {
+    "by": "g",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "g",
+     "text": "……那今天的呢？",
+     "emotion": "deadpan"
+    },
+    {
+     "by": "b",
+     "text": "连载。",
+     "emotion": "happy"
+    }
+   ],
+   "sfx": "ding"
+  }
+ ]
+}

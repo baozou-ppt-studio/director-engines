@@ -1,0 +1,182 @@
+{
+ "version": "story/1",
+ "id": "read-5-grandpa",
+ "title": "爷爷已读",
+ "logline": "爷爷学会了已读不回，全家开始反思",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "k",
+   "name": "爷爷",
+   "archetype": "boss",
+   "look": {
+    "color": "#c29b6c"
+   }
+  },
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "straight",
+   "look": {
+    "color": "#4f8cff"
+   }
+  }
+ ],
+ "setting": {
+  "id": "apartment"
+ },
+ "music": {
+  "mood": "sad-comic",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "爷爷，群里叫你吃饭。",
+     "emotion": "annoyed"
+    },
+    {
+     "by": "k",
+     "text": "看到了。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "👴",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "看到你倒是回啊！",
+     "emotion": "annoyed"
+    },
+    {
+     "by": "k",
+     "text": "你们教我的。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "pop",
+   "reaction": {
+    "by": "b",
+    "emotion": "confused"
+   }
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "b",
+     "text": "谁教的？",
+     "emotion": "confused"
+    },
+    {
+     "by": "k",
+     "text": "过年我发的拜年，你们都没回。",
+     "emotion": "sad"
+    }
+   ],
+   "prop": "🧧",
+   "sfx": "pop",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "我们……在抢红包。",
+     "emotion": "scared"
+    },
+    {
+     "by": "k",
+     "text": "我那条就是红包。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "💰",
+   "sfx": "impact"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "那钱呢？",
+     "emotion": "shock"
+    },
+    {
+     "by": "k",
+     "text": "没人领，退回来了。",
+     "emotion": "sad"
+    }
+   ],
+   "prop": "↩️",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "b",
+    "emotion": "sad"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "b",
+     "text": "爷爷我错了，你回一句吧！",
+     "emotion": "sad"
+    },
+    {
+     "by": "k",
+     "text": "已读。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "impact"
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "k",
+     "text": "红包再发一次，看你们抢不抢。",
+     "emotion": "happy"
+    }
+   ],
+   "prop": "🧧",
+   "sfx": "ding",
+   "reaction": {
+    "by": "b",
+    "emotion": "happy"
+   }
+  }
+ ]
+}
