@@ -2,6 +2,8 @@
 
 `Scene IR -> Engine Adapter`。上层 AI 只生成场景 JSON，不需要了解 GMod Lua。
 
+**新：[Director OS](os/README.md)**：剧本 IR → 打分筛选 → 镜头语法 → 片场（Canvas 云端出片 / GMod）→ 配音配乐字幕，一条命令出成片：`node os/cli.mjs make --brief "省钱"`。
+
 ## GMod 快速开始
 
 目标主机默认是 SSH 别名 `amdwsl-zt`，GMod 默认位于：

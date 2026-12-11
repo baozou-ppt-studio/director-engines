@@ -1,0 +1,13 @@
+{
+  "id": "gmod",
+  "label": "GMod 3D 小剧场（Source 引擎，qianwen_director addon）",
+  "runsIn": ["desktop-windows"],
+  "needs": ["Garry's Mod + qianwen_director addon", "SSH 到 GMod 主机（默认 amdwsl-zt）"],
+  "deterministic": true,
+  "frameExact": true,
+  "camera": {"presets": ["wide", "medium", "over_shoulder", "closeup", "low", "high"], "movements": ["static", "slow_push_in", "pull_out"], "shake": false},
+  "performance": {"emotions": [], "lipFlap": false, "actions": ["idle", "stand", "sit", "walk", "run"], "maxCast": 8},
+  "props": {"kind": "Source model path (props_* / 社区模型)"},
+  "settings": ["office", "apartment", "street", "rooftop", "void"],
+  "license": {"commercial": false, "notes": "自用可以；对外商用要另拿 Valve/Facepunch 许可，社区模型逐个核授权"}
+}

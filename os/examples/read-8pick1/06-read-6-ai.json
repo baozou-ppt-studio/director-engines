@@ -1,0 +1,177 @@
+{
+ "version": "story/1",
+ "id": "read-6-ai",
+ "title": "AI 已读",
+ "logline": "我给 AI 发消息，它也学会了已读不回",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "straight",
+   "look": {
+    "color": "#4f8cff"
+   }
+  },
+  {
+   "id": "a",
+   "name": "AI",
+   "archetype": "robot",
+   "look": {
+    "color": "#ffb02e"
+   }
+  }
+ ],
+ "setting": {
+  "id": "bedroom"
+ },
+ "music": {
+  "mood": "bouncy-comic",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "AI 也会已读不回？",
+     "emotion": "shock"
+    },
+    {
+     "by": "a",
+     "text": "正在思考。",
+     "emotion": "neutral"
+    }
+   ],
+   "prop": "🤖",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "思考十分钟了！",
+     "emotion": "annoyed"
+    },
+    {
+     "by": "a",
+     "text": "你的问题很深。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "⏳",
+   "sfx": "pop"
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "b",
+     "text": "我问的是一加一！",
+     "emotion": "angry"
+    },
+    {
+     "by": "a",
+     "text": "所以很深。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "➕",
+   "sfx": "pop",
+   "reaction": {
+    "by": "b",
+    "emotion": "deadpan"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "你就说等于几？",
+     "emotion": "angry"
+    },
+    {
+     "by": "a",
+     "text": "取决于你想听什么。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "🤔",
+   "sfx": "impact"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "你在模仿谁？",
+     "emotion": "confused"
+    },
+    {
+     "by": "a",
+     "text": "你回你妈的消息。",
+     "emotion": "neutral"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "b",
+     "text": "我马上回我妈！",
+     "emotion": "scared"
+    },
+    {
+     "by": "a",
+     "text": "她已读不回你了。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "💬",
+   "sfx": "impact"
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "a",
+     "text": "一加一等于二。",
+     "emotion": "happy"
+    }
+   ],
+   "sfx": "ding",
+   "reaction": {
+    "by": "b",
+    "emotion": "deadpan"
+   }
+  }
+ ]
+}
