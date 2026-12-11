@@ -9,7 +9,7 @@ B=/work/repo/os/stages/blender
 mkdir -p /work/out
 # 1) Galton board, 128 spp
 t0=$(date +%s)
-python -W ignore $B/shorts/galton.py --out /work/gal --device gpu --samples 128 2>&1 | grep -E "^\[galton\]"
+python -W ignore $B/shorts/galton.py --out /work/gal --device gpu --samples 128 2>&1 | grep --line-buffered -E "^\[galton\]"
 echo "@@T galton $(( $(date +%s) - t0 ))s"
 ffmpeg -y -loglevel error -framerate 30 -i /work/gal/%05d.jpg -c:v libx264 -crf 21 -preset slow -pix_fmt yuv420p /work/out/galton.mp4
 # 2) read-phone Shot IR through the stage scene, Cycles 64 spp
@@ -20,7 +20,7 @@ em={g:d+f for g,f in json.load(open(d+"emoji.json")).items()}
 json.dump({"shot":json.load(open(d+"shot.json")),"frames":"/work/rp","scale":1,"engine":"cycles","samples":64,"device":"gpu","emoji":em},open("/work/rp.json","w"))
 PY
 t0=$(date +%s)
-python -W ignore $B/scene.py /work/rp.json 2>&1 | grep -E "^\[blender\]"
+python -W ignore $B/scene.py /work/rp.json 2>&1 | grep --line-buffered -E "^\[blender\]"
 echo "@@T readphone $(( $(date +%s) - t0 ))s"
 ffmpeg -y -loglevel error -framerate 30 -i /work/rp/%05d.jpg -c:v libx264 -crf 21 -preset slow -pix_fmt yuv420p /work/out/readphone.mp4
 ls -la /work/out; nvidia-smi --query-gpu=name --format=csv,noheader
