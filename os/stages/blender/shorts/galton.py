@@ -145,8 +145,8 @@ tube_bottom = G.Y_RELEASE + 0.2
 add("cyl", (0, 0, tube_bottom + 14 * SLOT / 2), (2 * R + 0.22, 2 * R + 0.22, 14 * SLOT), m=glass, name="tube")
 add("cyl", (0, 0, tube_bottom), (2 * R + 0.5, 2 * R + 0.5, 0.3), m=brass, name="tube_ring")
 
-if args.engine == "workbench":  # no transmission there: glass would hide the board
-    for nm in ("front_glass", "tube"):
+if args.engine == "workbench" or os.environ.get("GALTON_NO_GLASS"):  # workbench has no transmission; on CPU the glass pane doubles render time
+    for nm in ("front_glass",) if args.engine != "workbench" else ("front_glass", "tube"):
         bpy.data.objects[nm].hide_render = True
 mats = {}
 for k in range(-1, G.BINS):
