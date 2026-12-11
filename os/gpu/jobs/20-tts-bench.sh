@@ -1,3 +1,4 @@
+source os/gpu/lib.sh
 set -x
 T=os/audio/tts; O=/work/out/bench; mkdir -p $O
 export DIRECTOR_TTS_MODELS=/work/asr COSYVOICE_DIR=/work/CosyVoice
@@ -21,4 +22,4 @@ for d in cosy-front qwen-front; do for f in $O/$d/*.wav; do ffmpeg -loglevel err
 # golden angle lines, split per engine so each venv loads once
 python3 -c "import json;j=json.load(open('/work/out/ga-jobs.json'));[json.dump([x for x in j if x['voice'].startswith(e)],open(f'/work/out/ga-{e}.json','w'),ensure_ascii=False) for e in ('cosy','qwen')]"
 for v in cosy qwen; do /work/venv-$v/bin/python $T/gpu_tts.py --batch /work/out/ga-$v.json --outdir /work/out/ga-$v 2>&1 | tail -2; done
-for f in /work/out/ga-*/*.wav; do ffmpeg -loglevel error -y -i $f -c:a flac -ar 24000 /tmp/x.flac && emit /tmp/x.flac ga/$(basename $f .wav).flac; done
+for f in /work/out/ga-*/*.wav; do ffmpeg -loglevel error -y -i $f -c:a libopus -b:a 64k /tmp/x.ogg && emit /tmp/x.ogg ga/$(basename $f .wav).ogg; done

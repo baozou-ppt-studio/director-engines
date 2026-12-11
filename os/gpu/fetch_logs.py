@@ -4,7 +4,7 @@ Prints the non-file log lines; writes each @@F file into outdir once all its chu
 import base64, collections, os, subprocess, sys
 iid, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
-txt = subprocess.run(["vastai", "logs", iid, "--tail", "1000000"], capture_output=True, text=True).stdout
+txt = subprocess.run(["vastai", "logs", iid, "--tail", "20000"], capture_output=True, text=True).stdout
 parts = collections.defaultdict(dict); tot = {}
 for ln in txt.splitlines():
     if ln.startswith("@@F "):
