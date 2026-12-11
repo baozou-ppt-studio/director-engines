@@ -24,7 +24,7 @@ while true; do
     while read -r job; do
       [ -z "$job" ] || [ -e "$DONE/$job" ] && continue
       log "job $job start"; t0=$(date +%s)
-      (cd $W/repo && bash -c "source os/gpu/lib.sh; source os/gpu/jobs/$job" 2>&1); rc=$?
+      (cd $W/repo && bash -c "source os/gpu/lib.sh; source os/gpu/jobs/$job" 2>&1 </dev/null); rc=$?  # ffmpeg would eat the queue on stdin
       touch "$DONE/$job"; log "job $job end rc=$rc sec=$(( $(date +%s) - t0 ))"
     done < <(grep -v '^#' $W/repo/os/gpu/queue.txt)
   fi

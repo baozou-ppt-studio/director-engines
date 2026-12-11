@@ -5,20 +5,28 @@ import base64, collections, os, subprocess, sys
 iid, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 txt = subprocess.run(["vastai", "logs", iid, "--tail", "20000"], capture_output=True, text=True).stdout
-parts = collections.defaultdict(dict); tot = {}
+parts = collections.defaultdict(dict)  # (name, n) -> {i: data}; later sends of the same file win
 for ln in txt.splitlines():
     if ln.startswith("@@F "):
         try:
             _, name, pos, data = ln.split(" ", 3); i, n = map(int, pos.split("/"))
         except ValueError:
             continue
-        parts[name][i] = data; tot[name] = n
+        if i == 1:
+            parts.pop((name, n), None)
+        parts[(name, n)][i] = data
     else:
         print(ln)
-for name, ch in parts.items():
-    if len(ch) == tot[name]:
-        p = os.path.join(out, name); os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
-        open(p, "wb").write(base64.b64decode("".join(ch[i] for i in sorted(ch))))
-        print(f"## got {name} ({os.path.getsize(p)} B)", file=sys.stderr)
-    else:
-        print(f"## partial {name} {len(ch)}/{tot[name]}", file=sys.stderr)
+done = set()
+for (name, n), ch in reversed(list(parts.items())):
+    if name in done or len(ch) != n:
+        continue
+    try:
+        blob = base64.b64decode("".join(ch[i] for i in sorted(ch)), validate=True)
+    except Exception:
+        continue
+    p = os.path.join(out, name); os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
+    open(p, "wb").write(blob); done.add(name)
+    print(f"## got {name} ({len(blob)} B)", file=sys.stderr)
+for name in {k[0] for k in parts} - done:
+    print(f"## missing {name}", file=sys.stderr)
