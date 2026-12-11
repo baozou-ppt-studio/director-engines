@@ -1,4 +1,1 @@
-40-blender.sh
-42-fox.sh
-45-retry.sh
-41-send-galton.sh
+50-blender-all.sh
