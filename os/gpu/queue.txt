@@ -2,3 +2,4 @@
 10-setup.sh
 20-tts-bench.sh
 30-scriptagent.sh
+21-resend.sh
