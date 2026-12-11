@@ -17,7 +17,7 @@ import {compose, contactSheet} from "./post/compose.mjs";
 import {record, learn, rememberParts, PARTS} from "./feedback/learn.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const STAGES = {canvas: "./stages/canvas/render.mjs", gmod: "./stages/gmod/export.mjs"};
+const STAGES = {canvas: "./stages/canvas/render.mjs", gmod: "./stages/gmod/export.mjs", blender: "./stages/blender/render.mjs"};
 
 function parse(argv) {
   const out = {_: []};
