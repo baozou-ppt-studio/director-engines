@@ -65,6 +65,7 @@ def speakable(text):
     t = re.sub(r"(\d)\s*°", r"\1度", text)  # engines skip the degree sign
     t = re.sub(r"(\d+(?:\.\d+)?)%", r"百分之\1", t)
     t = re.sub(r"[「」『』“”\"]", "", t)
+    t = t.replace("、", "，")  # kokoro garbles enumerations joined by 、 (一、二、四、八 -> 一偶尔斯把)
     # spell out upper-case acronyms (PPT, KPI); engines drop them
     t = re.sub(r"[A-Z]{2,5}", lambda m: " " + " ".join(m.group(0)) + " ", t)
     for pat, rep in POLYPHONE:
