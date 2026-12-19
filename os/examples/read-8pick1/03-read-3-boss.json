@@ -1,0 +1,177 @@
+{
+ "version": "story/1",
+ "id": "read-3-boss",
+ "title": "老板已读",
+ "logline": "我发请假条，老板已读不回，我开始自己解读",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "fool",
+   "look": {
+    "color": "#4f8cff"
+   }
+  },
+  {
+   "id": "c",
+   "name": "同事",
+   "archetype": "schemer",
+   "look": {
+    "color": "#7bd389"
+   }
+  }
+ ],
+ "setting": {
+  "id": "office"
+ },
+ "music": {
+  "mood": "corporate-comic",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "老板已读，没回。",
+     "emotion": "scared"
+    },
+    {
+     "by": "c",
+     "text": "那就是批了。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "b",
+     "text": "也可能是没批？",
+     "emotion": "confused"
+    },
+    {
+     "by": "c",
+     "text": "没批他会回滚。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "🤔",
+   "sfx": "pop"
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "b",
+     "text": "他现在在打字……",
+     "emotion": "scared"
+    },
+    {
+     "by": "c",
+     "text": "打字超一分钟是加班。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "⌨️",
+   "sfx": "pop",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "停了。",
+     "emotion": "shock"
+    },
+    {
+     "by": "c",
+     "text": "停了是在想怎么开你。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "🔥",
+   "sfx": "impact"
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "b",
+     "text": "他发了：收到。",
+     "emotion": "confused"
+    },
+    {
+     "by": "c",
+     "text": "收到，就是收到。",
+     "emotion": "neutral"
+    }
+   ],
+   "prop": "✅",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "b",
+    "emotion": "deadpan"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "b",
+     "text": "那我这一小时在干嘛？",
+     "emotion": "angry"
+    },
+    {
+     "by": "c",
+     "text": "在已读不回我的周报。",
+     "emotion": "smug"
+    }
+   ],
+   "prop": "📄",
+   "sfx": "impact",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "b",
+     "text": "……收到。",
+     "emotion": "deadpan"
+    }
+   ],
+   "sfx": "ding"
+  }
+ ]
+}

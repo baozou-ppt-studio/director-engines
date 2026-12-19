@@ -1,0 +1,67 @@
+{
+ "judge": "agent (Claude Opus 5.5), rubric = critic/judge.mjs JUDGE_RULES",
+ "ranking": [
+  {
+   "id": "read-2-phone",
+   "why": "新前提（两部手机替主人谈恋爱），第一句就是冲突，结尾回扣'已读'，可做系列"
+  },
+  {
+   "id": "read-7-detective",
+   "why": "过度解读层层升级，'头像换成海'可截图，'批了'打脸前文"
+  },
+  {
+   "id": "read-5-grandpa",
+   "why": "红包没人领退回来的反转有情绪，适合转家族群；但开场是寒暄，前 2 秒弱"
+  },
+  {
+   "id": "read-1-newspaper",
+   "why": "夸张升级顺，'连载'收尾好；纯靠夸张，情绪单薄"
+  },
+  {
+   "id": "read-6-ai",
+   "why": "镜像反转一句就懂，但 AI 题材同质化"
+  },
+  {
+   "id": "read-8-literal",
+   "why": "复读'已读'可预期，反转'自动回复'猜得到"
+  },
+  {
+   "id": "read-3-boss",
+   "why": "职场共鸣强，但反转'收到就是收到'泄气"
+  },
+  {
+   "id": "read-4-countdown",
+   "why": "第四拍起逻辑混乱（回我自己），观众跟不上"
+  }
+ ],
+ "decisions": {
+  "read-3-boss|read-7-detective": {
+   "winner": "read-7-detective",
+   "reason": "老板版的反转只是'收到就是收到'，泄气；侦探版每一步都更离谱，结尾'批了'把前面的分析全部打脸"
+  },
+  "read-6-ai|read-4-countdown": {
+   "winner": "read-6-ai",
+   "reason": "三秒原则到第四拍逻辑就乱了（回我自己），观众跟不上；AI 版的镜像反转一句就懂"
+  },
+  "read-1-newspaper|read-5-grandpa": {
+   "winner": "read-5-grandpa",
+   "reason": "报纸版好笑但纯靠夸张；爷爷版的反转（红包没人领退回来了）让人笑完心里一紧，会被转进家族群"
+  },
+  "read-2-phone|read-8-literal": {
+   "winner": "read-2-phone",
+   "reason": "复读'已读'的梗容易猜到；两部手机替主人谈恋爱是新前提，画面也最好拍"
+  },
+  "read-7-detective|read-6-ai": {
+   "winner": "read-7-detective",
+   "reason": "AI 题材同质化多；侦探版的'头像换成海'是可截图的金句"
+  },
+  "read-5-grandpa|read-2-phone": {
+   "winner": "read-2-phone",
+   "reason": "爷爷版情绪更深但第一句是寒暄，前 2 秒留不住人；手机版第一句就是'九条一条没回'"
+  },
+  "read-7-detective|read-2-phone": {
+   "winner": "read-2-phone",
+   "reason": "两条都好，手机版的前提更原创、结尾'已读就行'回扣标题，系列化空间更大"
+  }
+ }
+}

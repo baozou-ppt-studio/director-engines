@@ -1,0 +1,33 @@
+{
+  "version": "story/1",
+  "id": "ai-interview-three-words",
+  "title": "三个字",
+  "logline": "AI 面试官让我介绍自己，要求的字数越来越少",
+  "format": {"aspect": "9:16", "targetSec": 30, "lang": "zh", "structure": "shrinking-ask"},
+  "cast": [
+    {"id": "me", "name": "我", "archetype": "straight", "look": {"color": "#4f8cff"}},
+    {"id": "ai", "name": "面试官", "archetype": "robot", "look": {"color": "#ffb02e"}}
+  ],
+  "setting": {"id": "office"},
+  "music": {"mood": "corporate-comic", "bpm": 108},
+  "beats": [
+    {"id": "b1", "role": "hook", "tension": 6, "prop": "🎤", "sfx": "ding",
+     "lines": [{"by": "ai", "text": "请用三个字介绍你自己。", "emotion": "neutral"}, {"by": "me", "text": "……我很强。", "emotion": "smug"}]},
+    {"id": "b2", "role": "escalate", "tension": 6, "sfx": "pop",
+     "lines": [{"by": "ai", "text": "很好。现在用一个字。", "emotion": "happy"}, {"by": "me", "text": "强。", "emotion": "smug"}]},
+    {"id": "b3", "role": "escalate", "tension": 7, "sfx": "ding",
+     "lines": [{"by": "ai", "text": "很好。现在用零个字。", "emotion": "happy"}, {"by": "me", "text": "……", "emotion": "deadpan"}],
+     "reaction": {"by": "me", "emotion": "deadpan"}},
+    {"id": "b4", "role": "escalate", "tension": 8, "prop": "💰", "sfx": "impact",
+     "lines": [{"by": "ai", "text": "完美。用沉默报一下期望薪资。", "emotion": "smug"}, {"by": "me", "text": "这段沉默，两万。", "emotion": "annoyed"}],
+     "reaction": {"by": "ai", "emotion": "shock"}},
+    {"id": "b5", "role": "turn", "tension": 8, "sfx": "scratch",
+     "lines": [{"by": "me", "text": "等等，你到底是谁？", "emotion": "confused"}, {"by": "ai", "text": "我也是来面试的。", "emotion": "sad"}],
+     "reaction": {"by": "me", "emotion": "shock"}},
+    {"id": "b6", "role": "payoff", "tension": 10, "sfx": "impact", "callback": "字",
+     "lines": [{"by": "ai", "text": "我被刷了，他们嫌我字太多。", "emotion": "sad"}],
+     "reaction": {"by": "me", "emotion": "confused"}},
+    {"id": "b7", "role": "button", "tension": 6, "sfx": "ding",
+     "lines": [{"by": "me", "text": "……强。", "emotion": "deadpan"}]}
+  ]
+}

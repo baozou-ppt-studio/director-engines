@@ -1,0 +1,181 @@
+{
+ "version": "story/1",
+ "id": "read-2-phone",
+ "title": "手机替我回",
+ "logline": "我不回消息，手机实在看不下去了",
+ "format": {
+  "aspect": "9:16",
+  "targetSec": 30,
+  "lang": "zh"
+ },
+ "cast": [
+  {
+   "id": "p",
+   "name": "手机",
+   "archetype": "robot",
+   "look": {
+    "color": "#ffb02e"
+   }
+  },
+  {
+   "id": "b",
+   "name": "我",
+   "archetype": "straight",
+   "look": {
+    "color": "#4f8cff"
+   }
+  }
+ ],
+ "setting": {
+  "id": "bedroom"
+ },
+ "music": {
+  "mood": "bouncy-comic",
+  "bpm": 112
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "role": "hook",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "p",
+     "text": "她发了九条，你一条没回。",
+     "emotion": "annoyed"
+    },
+    {
+     "by": "b",
+     "text": "我在等灵感。",
+     "emotion": "deadpan"
+    }
+   ],
+   "prop": "📱",
+   "sfx": "ding"
+  },
+  {
+   "id": "b2",
+   "role": "escalate",
+   "tension": 6,
+   "lines": [
+    {
+     "by": "p",
+     "text": "那我替你回了个嗯。",
+     "emotion": "smug"
+    },
+    {
+     "by": "b",
+     "text": "嗯？你疯了？",
+     "emotion": "shock"
+    }
+   ],
+   "prop": "💬",
+   "sfx": "pop",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b3",
+   "role": "escalate",
+   "tension": 7,
+   "lines": [
+    {
+     "by": "p",
+     "text": "她回了个哦。",
+     "emotion": "neutral"
+    },
+    {
+     "by": "b",
+     "text": "完了，哦比嗯还冷。",
+     "emotion": "scared"
+    }
+   ],
+   "prop": "🧊",
+   "sfx": "pop"
+  },
+  {
+   "id": "b4",
+   "role": "escalate",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "p",
+     "text": "我又回了个好的。",
+     "emotion": "smug"
+    },
+    {
+     "by": "b",
+     "text": "你在吵架吗！",
+     "emotion": "angry"
+    }
+   ],
+   "prop": "🔥",
+   "sfx": "impact",
+   "reaction": {
+    "by": "p",
+    "emotion": "happy"
+   }
+  },
+  {
+   "id": "b5",
+   "role": "turn",
+   "tension": 8,
+   "lines": [
+    {
+     "by": "p",
+     "text": "放心，对面也是她手机。",
+     "emotion": "happy"
+    },
+    {
+     "by": "b",
+     "text": "……你们聊多久了？",
+     "emotion": "confused"
+    }
+   ],
+   "prop": "🤖",
+   "sfx": "scratch",
+   "reaction": {
+    "by": "b",
+    "emotion": "shock"
+   }
+  },
+  {
+   "id": "b6",
+   "role": "payoff",
+   "tension": 9,
+   "lines": [
+    {
+     "by": "p",
+     "text": "我们下周见家长。",
+     "emotion": "happy"
+    },
+    {
+     "by": "b",
+     "text": "我还没回她九条！",
+     "emotion": "shock"
+    }
+   ],
+   "prop": "💍",
+   "sfx": "impact"
+  },
+  {
+   "id": "b7",
+   "role": "button",
+   "tension": 5,
+   "lines": [
+    {
+     "by": "p",
+     "text": "不用回了，已读就行。",
+     "emotion": "smug"
+    }
+   ],
+   "sfx": "ding",
+   "reaction": {
+    "by": "b",
+    "emotion": "deadpan"
+   }
+  }
+ ]
+}
