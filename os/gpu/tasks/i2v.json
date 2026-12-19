@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "wan_i2v",
+  "w": 704,
+  "h": 1280,
+  "frames": 121,
+  "steps": 40,
+  "fps": 24,
+  "name": "i2v-heron",
+  "image": "/work/out/gen/img-heron.png",
+  "prompt": "Chinese ink wash painting comes alive: the white heron slowly spreads its wings and takes off from the water, reeds sway gently, mist drifts, ink painting style"
+ },
+ {
+  "kind": "wan_i2v",
+  "w": 704,
+  "h": 1280,
+  "frames": 121,
+  "steps": 40,
+  "fps": 24,
+  "name": "i2v-mountain",
+  "image": "/work/out/gen/img-mountain.png",
+  "prompt": "The oil painting comes alive: clouds drift slowly past the snowy peaks, golden sunset light shifts across the snow, painterly brush strokes"
+ }
+]

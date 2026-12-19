@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "ltx",
+  "w": 512,
+  "h": 896,
+  "frames": 121,
+  "steps": 40,
+  "fps": 24,
+  "name": "ltx-ink",
+  "prompt": "Macro shot of black ink drops falling into clear water, blooming into soft swirling clouds against a white background, slow motion, elegant and calm"
+ },
+ {
+  "kind": "ltx",
+  "w": 512,
+  "h": 896,
+  "frames": 121,
+  "steps": 40,
+  "fps": 24,
+  "name": "ltx-koi",
+  "prompt": "Top-down view of two orange and white koi fish swimming gracefully in a dark green pond, gentle ripples on the water surface, lotus leaves, cinematic"
+ },
+ {
+  "kind": "wan",
+  "w": 704,
+  "h": 1280,
+  "frames": 121,
+  "steps": 40,
+  "fps": 24,
+  "name": "wan-ink",
+  "prompt": "Macro shot of black ink drops falling into clear water, blooming into soft swirling clouds against a white background, slow motion, elegant and calm"
+ },
+ {
+  "kind": "wan",
+  "w": 704,
+  "h": 1280,
+  "frames": 121,
+  "steps": 40,
+  "fps": 24,
+  "name": "wan-koi",
+  "prompt": "Top-down view of two orange and white koi fish swimming gracefully in a dark green pond, gentle ripples on the water surface, lotus leaves, cinematic"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-heron",
+  "prompt": "Traditional Chinese ink wash painting (sumi-e) of a single white heron standing in shallow water among a few reeds, soft mist, large areas of empty white rice paper, expressive black brush strokes, minimalist, vertical composition"
+ },
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-cat-line",
+  "prompt": "Minimalist continuous single-line drawing of a cat sitting and looking up, black ink pen on clean white paper, elegant clean strokes, no shading, centered, vertical"
+ },
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-fisherman",
+  "prompt": "Black and white portrait photograph of an old fisherman with deep wrinkles and a white beard, dramatic side lighting, high contrast, plain dark background, vertical"
+ },
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-mountain",
+  "prompt": "Oil painting of snowy mountain peaks at sunset, golden and rose light on the snow, deep blue shadows, thick impasto brush strokes, vibrant colors, vertical composition"
+ },
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-sunflower",
+  "prompt": "Top-down macro photo of a sunflower head, seeds forming perfect Fibonacci spirals, golden petals around the edge, warm soft light, vertical"
+ },
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-koi",
+  "prompt": "Top-down view of two koi fish, orange and white, swimming in a dark green pond with a few lotus leaves, cinematic lighting, vertical"
+ },
+ {
+  "kind": "zimage",
+  "w": 896,
+  "h": 1600,
+  "name": "img-lighthouse",
+  "prompt": "A lone lighthouse on a cliff at night under a sky full of stars and the milky way, long exposure, cinematic, deep blue, vertical"
+ }
+]
