@@ -1,9 +1,1 @@
-00-hello.sh
-10-setup.sh
-20-tts-bench.sh
-30-scriptagent.sh
-25-cosy.sh
-21-resend.sh
-22-resend.sh
-31-scriptagent.sh
-32-scriptagent-full.sh
+50-blender-all.sh
