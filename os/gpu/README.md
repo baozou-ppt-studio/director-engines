@@ -5,7 +5,7 @@
 ```bash
 pip install vastai && vastai set api-key "$VAST_API"
 vastai create instance <offer_id> --image nvidia/cuda:12.4.1-cudnn-devel-ubuntu22.04 --disk 120 --args bash -c \
-  'apt-get update -qq && apt-get install -y -qq curl ca-certificates >/dev/null && curl -fsSL https://raw.githubusercontent.com/baozou-ppt-studio/director-engines/<branch>/os/gpu/agent.sh -o /agent.sh && BRANCH=<branch> exec bash /agent.sh'
+  'apt-get update -qq && apt-get install -y -qq curl ca-certificates >/dev/null && curl -fsSL https://raw.githubusercontent.com/seeisbelieving/director-engines/<branch>/os/gpu/agent.sh -o /agent.sh && BRANCH=<branch> exec bash /agent.sh'
 # 往 queue.txt 加作业、push；机器 45 秒内拉到并执行
 python3 os/gpu/fetch_logs.py <instance_id> out/      # 打印日志，还原 @@F 文件
 vastai destroy instance <instance_id> -y               # 用完马上销毁

@@ -4,7 +4,7 @@
 # It polls this branch on GitHub and runs each script listed in os/gpu/queue.txt once, in order.
 # vast.ai cuts log lines at ~480 chars, so files come back as 360-char base64 lines:  @@F <name> <i>/<n> <data>   (see os/gpu/fetch_logs.py)
 set -u
-REPO=${REPO:-baozou-ppt-studio/director-engines}
+REPO=${REPO:-seeisbelieving/director-engines}
 BRANCH=${BRANCH:-claude/project-thread-rs2vj7}
 export W=/work DONE=/work/.done
 mkdir -p $W $DONE
