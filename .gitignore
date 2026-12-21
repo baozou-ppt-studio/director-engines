@@ -1,3 +1,4 @@
 out/
 node_modules/
 os/feedback/parts/
+__pycache__/
