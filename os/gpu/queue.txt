@@ -1,10 +1,1 @@
-40-gen-setup.sh
-41-images.sh
-42-videos.sh
-43-i2v.sh
-44-fix-index.sh
-45-images.sh
-46-videos.sh
-47-i2v.sh
-48-i2v-code.sh
-49-wan-t2v.sh
+50-blender-all.sh

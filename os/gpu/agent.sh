@@ -4,14 +4,14 @@
 # It polls this branch on GitHub and runs each script listed in os/gpu/queue.txt once, in order.
 # vast.ai cuts log lines at ~480 chars, so files come back as 360-char base64 lines:  @@F <name> <i>/<n> <data>   (see os/gpu/fetch_logs.py)
 set -u
-REPO=${REPO:-baozou-ppt-studio/director-engines}
+REPO=${REPO:-seeisbelieving/director-engines}
 BRANCH=${BRANCH:-claude/project-thread-rs2vj7}
 export W=/work DONE=/work/.done
 mkdir -p $W $DONE
 log() { echo "@@ $(date -u +%H:%M:%S) $*"; }
 export DEBIAN_FRONTEND=noninteractive
 log boot; nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
-apt-get update -qq && apt-get install -y -qq git curl ffmpeg sox libsox-dev python3-dev build-essential >/dev/null 2>&1
+apt-get update -qq && apt-get install -y -qq git curl ffmpeg python3 ${EXTRA_APT:-} >/dev/null 2>&1
 command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh >/dev/null 2>&1; }
 export PATH=$HOME/.local/bin:$PATH
 git clone -q -b "$BRANCH" "https://github.com/$REPO" $W/repo

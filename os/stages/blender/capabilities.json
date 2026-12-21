@@ -1,0 +1,14 @@
+{
+  "id": "blender",
+  "label": "Blender 3D 小剧场（bpy 无头，Eevee/Cycles，全程序建模）",
+  "runsIn": ["cloud", "desktop", "gpu"],
+  "needs": ["pip install bpy（或 Blender 4.2+ 可执行文件）", "ffmpeg", "playwright chromium（只用来把 emoji 道具转成贴图）"],
+  "deterministic": true,
+  "frameExact": true,
+  "camera": {"presets": ["wide", "two_shot", "medium", "over_shoulder", "closeup"], "movements": ["static", "push_in", "slow_push_in", "pull_out", "crash_zoom", "punch_in"], "shake": true, "depthOfField": true},
+  "performance": {"emotions": ["neutral", "happy", "smug", "annoyed", "angry", "shock", "sad", "confused", "scared", "deadpan"], "lipFlap": true, "actions": ["idle", "stand"], "maxCast": 4},
+  "props": {"kind": "emoji 贴纸（Noto Color Emoji, SIL OFL）浮在角色旁"},
+  "settings": ["bedroom", "office", "apartment", "street", "rooftop", "void"],
+  "cost": {"cpu4": "Eevee 4 samples 1080×1920 约 8–10 s/帧（软件 GL）", "gpu": "见 README 实测"},
+  "license": {"commercial": true, "notes": "场景和角色全部由 scene.py 用几何体生成，Blender 渲染输出不受 GPL 约束；道具 emoji 为 OFL"}
+}
